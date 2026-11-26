@@ -1,0 +1,1327 @@
+<!-- Home Feed & Stories -->
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_tab" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700&amp;family=Outfit:wght@600;700&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { colors: { "primary-container": "#b76dff", "surface-variant": "#36343a", "on-error": "#690005", "on-tertiary-fixed": "#001f26", "on-secondary-container": "#ffd8fd", "on-tertiary": "#003640", "on-secondary": "#580065", "surface": "#141318", "on-secondary-fixed": "#36003e", "tertiary-fixed-dim": "#4cd7f6", "outline-variant": "#4d4354", "surface-tint": "#ddb7ff", "inverse-on-surface": "#312f35", "tertiary-fixed": "#acedff", "on-primary-fixed": "#2c0051", "on-tertiary-container": "#002f38", "inverse-primary": "#842bd2", "secondary": "#fbabff", "secondary-container": "#ae05c6", "error": "#ffb4ab", "on-error-container": "#ffdad6", "on-primary": "#490080", "secondary-fixed": "#ffd6fd", "background": "#141318", "surface-container-low": "#1c1b20", "on-surface-variant": "#cfc2d6", "on-tertiary-fixed-variant": "#004e5c", "primary-fixed-dim": "#ddb7ff", "inverse-surface": "#e6e1e8", "on-secondary-fixed-variant": "#7c008e", "primary": "#ddb7ff", "on-primary-container": "#400071", "surface-container-highest": "#36343a", "tertiary": "#4cd7f6", "on-surface": "#e6e1e8", "outline": "#988d9f", "primary-fixed": "#f0dbff", "on-primary-fixed-variant": "#6900b3", "tertiary-container": "#009eb9", "surface-container-lowest": "#0f0d13", "secondary-fixed-dim": "#fbabff", "surface-container": "#201f24", "surface-container-high": "#2b292f", "surface-bright": "#3a383e", "surface-dim": "#141318", "on-background": "#e6e1e8", "error-container": "#93000a" }, borderRadius: { "DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px" }, spacing: { "space-xl": "2rem", "space-xs": "0.5rem", "space-md": "1rem", "space-2xl": "3rem", "space-lg": "1.5rem", "gutter-desktop": "1.5rem", "margin": "1rem", "space-sm": "0.75rem", "space-2xs": "0.25rem", "margin-desktop": "2.5rem", "gutter": "1rem" }, fontFamily: { "label-lg": ["Inter"], "headline-lg-mobile": ["Outfit"], "headline-sm": ["Outfit"], "headline-lg": ["Outfit"], "body-md": ["Plus Jakarta Sans"], "label-sm": ["Inter"], "body-sm": ["Plus Jakarta Sans"], "display-lg-mobile": ["Outfit"], "body-lg": ["Plus Jakarta Sans"], "label-md": ["Inter"], "display-lg": ["Outfit"] }, fontSize: { "label-lg": ["0.875rem", { lineHeight: "1.25rem", letterSpacing: "0.02em", fontWeight: "600" }], "headline-lg-mobile": ["1.5rem", { lineHeight: "2rem", letterSpacing: "-0.015em", fontWeight: "600" }], "headline-sm": ["1.25rem", { lineHeight: "1.75rem", letterSpacing: "-0.01em", fontWeight: "600" }], "headline-lg": ["2rem", { lineHeight: "2.5rem", letterSpacing: "-0.02em", fontWeight: "600" }], "body-md": ["0.9375rem", { lineHeight: "1.5rem", letterSpacing: "0.005em", fontWeight: "400" }], "label-sm": ["0.6875rem", { lineHeight: "0.875rem", letterSpacing: "0.04em", fontWeight: "500" }], "body-sm": ["0.8125rem", { lineHeight: "1.25rem", letterSpacing: "0.01em", fontWeight: "400" }], "display-lg-mobile": ["2.25rem", { lineHeight: "2.75rem", letterSpacing: "-0.02em", fontWeight: "700" }], "body-lg": ["1.125rem", { lineHeight: "1.75rem", letterSpacing: "0em", fontWeight: "400" }], "label-md": ["0.75rem", { lineHeight: "1rem", letterSpacing: "0.03em", fontWeight: "600" }], "display-lg": ["3.5rem", { lineHeight: "4rem", letterSpacing: "-0.03em", fontWeight: "700" }] } } } };</script><style>@layer base { html, body { margin: 0; padding: 0; } .pb-safe { padding-bottom: env(safe-area-inset-bottom, 0px); } .pt-safe { padding-top: env(safe-area-inset-top, 0px); } main > :first-child { margin-top: 0 !important; } main > :last-child { margin-bottom: 0 !important; } } ::-webkit-scrollbar { display: none; }</style></head><body class="bg-surface font-body-md text-on-surface min-h-screen flex flex-col antialiased selection:bg-primary/30 selection:text-primary"><header class="fixed top-0 w-full z-50 bg-surface-container-lowest/80 backdrop-blur-xl shadow-[0_4px_24px_rgba(0,0,0,0.4)]"><div class="pt-safe"><div class="h-6 px-margin flex items-center justify-between text-on-surface-variant font-label-sm text-label-sm"><span class="font-semibold text-on-surface tracking-tight">9:41</span><div class="flex items-center gap-space-2xs"><span class="material-symbols-outlined text-sm">signal_cellular_alt</span><span class="material-symbols-outlined text-sm">wifi</span><span class="material-symbols-outlined text-sm rotate-90">battery_full</span></div></div></div><div class="h-16 px-margin flex items-center justify-between"><div class="flex items-center gap-space-xs"><img alt="RINGRAM Emblem" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrD6eyEMxIyz4fPD8mu5BMcSsgzQh9vpWTeNuSdA-AR8Dmex4nMqOWi-0Ax4cXmBWtBAhSFrgn1A-hZf2miW2xINxkkUELZFXIuvLdiJLLQku5QeHtj-KGdDnJ8Zz2ZtPpoPLeEuBjkFOsCDoQVf5DkOGrXhXILRppxMnONq-pw4vfvfegi5h-coreZSP83B6JPa8eiOb24E71Q_wXfrnM47fqx-HhTB4NPFfjtYUjA"/><div class="flex flex-col"><span class="font-headline-lg-mobile text-headline-lg-mobile tracking-wider uppercase font-bold text-transparent bg-clip-text bg-gradient-to-r from-primary via-secondary to-primary-container leading-none">RINGRAM</span><span class="font-label-sm text-label-sm text-primary/80 tracking-widest uppercase hidden">Home Feed</span></div></div><div class="flex items-center gap-space-2xs"><button aria-label="Notifications" class="relative w-11 h-11 flex items-center justify-center rounded-full text-on-surface hover:text-primary transition-colors hover:bg-surface-container-high/50"><span class="material-symbols-outlined text-2xl">notifications</span><span class="absolute top-2.5 right-2.5 w-2 h-2 rounded-full bg-primary ring-2 ring-surface-container-lowest shadow-[0_0_8px_#ddb7ff]"></span></button><button aria-label="Messages" class="relative w-11 h-11 flex items-center justify-center rounded-full text-on-surface hover:text-primary transition-colors hover:bg-surface-container-high/50"><span class="material-symbols-outlined text-2xl">send</span></button><div class="pl-space-2xs"><img alt="Profile" class="w-8 h-8 rounded-full object-cover ring-2 ring-primary/40 shadow-[0_0_10px_rgba(221,183,255,0.25)]" src="https://lh3.googleusercontent.com/aida-public/AB6AXuADCSOFbw_wHxgnamhs6Z5tF3AUrW_ydjStPM_OiPf077smJZ5br-C1Q-9DXzTk4SvnEZCLk_HNxmmq66xoz2vjGbA13r3ZnfOaM9KbybhX3qTBHKJ_V0UwPxlTtN2BQKgezxWX6iKQhHTb0yeSn0cxw82pen6QUjoW2lyAOZpbL9PdjyKozM_IjHRzN25svxmKFjvPFiXDeImmqJ_866LEcWI-SHSNRwyS-UJ6Iw"/></div></div></div></header><main class="flex-1 flex flex-col relative w-full pt-16 pb-28 bg-surface"><div class="flex flex-col w-full select-none">
+<!-- Interactive Stories Tray -->
+<section class="w-full pt-space-xs pb-space-sm px-margin overflow-hidden">
+<div class="flex items-center gap-space-sm overflow-x-auto no-scrollbar py-space-xs">
+<!-- User's Story (Create State) -->
+<button aria-label="Add to your story" class="flex flex-col items-center gap-1.5 flex-shrink-0 group focus:outline-none">
+<div class="relative p-0.5 rounded-full">
+<div class="w-16 h-16 rounded-full overflow-hidden bg-surface-container p-0.5">
+<img class="w-full h-full object-cover rounded-full group-hover:scale-105 transition-transform duration-300" data-alt="Portrait of a trendy digital creator with stylish braided hair, subtle holographic eye makeup, bathed in moody ultraviolet and dark purple neon studio light, high-end editorial photography." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB6Alg7ULZYjdHd5YYcvgMlVj0EzML2oEK7wgmAdypyAGZhyc-zt7L7lHoNIQRF3GD45ouz-UPaeiWpxZJOCFYZRcXZkEalmkqQt90UPSDjEXZJyZhFOwXcOLPrgm-QQu20KtFTnpZSdRBPgF5H1waMgSuST4a6nkh0P5S00uL7mhNMT4p_4CSIsNyX-wDpWyj69XdDhpGLRNV7jGlDmCuCWZZvqywD1xd1SU8NCA"/>
+</div>
+<span class="absolute bottom-0 right-0 w-5 h-5 rounded-full bg-gradient-to-tr from-inverse-primary to-secondary flex items-center justify-center text-on-secondary shadow-lg shadow-secondary-container/50">
+<span class="material-symbols-outlined text-sm font-bold">add</span>
+</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant truncate max-w-[68px]">Your Story</span>
+</button>
+<!-- Creator Story: kairo_synth (Active Glowing Ring) -->
+<button aria-label="View story by kairo synth" class="flex flex-col items-center gap-1.5 flex-shrink-0 group focus:outline-none">
+<div class="relative p-[2.5px] rounded-full bg-gradient-to-tr from-tertiary via-primary to-secondary shadow-[0_0_14px_rgba(221,183,255,0.65)] group-active:scale-95 transition-transform">
+<div class="p-0.5 rounded-full bg-surface-container-lowest">
+<div class="w-15 h-15 rounded-full overflow-hidden bg-surface-container-high">
+<img class="w-full h-full object-cover rounded-full group-hover:scale-105 transition-transform duration-300" data-alt="Futuristic portrait of a cyberpunk synthwave musician wearing chromatic titanium visor glasses, purple ambient side rim lighting, deep midnight violet shadows." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBybcr3O-BxZSgdRb18_XWjiUqib-VJlSgc4yZCelEqQOne9QRyZkS6ztIVusq6rW2ZF9JsxdJMEXNSH9mQfWP1HsoMuEGDwTN35T0rWrG9tjkyqtk0NvFHoaPBUm8lO0Ay-54ySSoPm2jF22Tnp9tNgGZpzfASJeAyxsRW-yTe9sMrI1TwQkqGUE1Du0YrXyCCeM3kjsB2jgbAM2LZKxqjIbGmvhvrElGkSIW8PQ"/>
+</div>
+</div>
+<span class="absolute -top-1 -right-0.5 w-3 h-3 rounded-full bg-tertiary shadow-[0_0_8px_#4cd7f6] ring-2 ring-surface-container-lowest animate-pulse"></span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface truncate max-w-[68px] font-semibold">kairo_synth</span>
+</button>
+<!-- Creator Story: elena.noir -->
+<button aria-label="View story by Elena Noir" class="flex flex-col items-center gap-1.5 flex-shrink-0 group focus:outline-none">
+<div class="relative p-[2.5px] rounded-full bg-gradient-to-tr from-secondary via-primary-container to-primary shadow-[0_0_12px_rgba(183,109,255,0.5)] group-active:scale-95 transition-transform">
+<div class="p-0.5 rounded-full bg-surface-container-lowest">
+<div class="w-15 h-15 rounded-full overflow-hidden bg-surface-container-high">
+<img class="w-full h-full object-cover rounded-full group-hover:scale-105 transition-transform duration-300" data-alt="Chic avant-garde female model in an obsidian high-collar structured jacket, glistening iridescent cheek highlight, dark magenta ambient lighting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAAfsZum7ZRtepucSTdjw39_ZI4XCr_mzB2YRJF7_qirHwOdf5R8BOi4w49PmBaUYxi0persrDUvMOFd9mco-01v6S30wkNMR9W4Z-ejBON-UjdFRZ0MX5TSn7LxHo0ezCnbtPLdvXYjqoL8SJo31lLdXgZrQBBIqg_usPnAIGq57Kv0M-z5grB-D_u3C75rtvtxL9mkcjEAMxKXnB_kE2wP1Va298PmkjYNZsPcw"/>
+</div>
+</div>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface truncate max-w-[68px]">elena.noir</span>
+</button>
+<!-- Creator Story: tokyo_drift -->
+<button aria-label="View story by tokyo drift" class="flex flex-col items-center gap-1.5 flex-shrink-0 group focus:outline-none">
+<div class="relative p-[2.5px] rounded-full bg-gradient-to-tr from-primary via-tertiary-fixed-dim to-secondary shadow-[0_0_10px_rgba(76,215,246,0.4)] group-active:scale-95 transition-transform">
+<div class="p-0.5 rounded-full bg-surface-container-lowest">
+<div class="w-15 h-15 rounded-full overflow-hidden bg-surface-container-high">
+<img class="w-full h-full object-cover rounded-full group-hover:scale-105 transition-transform duration-300" data-alt="Street photographer with a mirrorless camera looking over a rainy Tokyo street at night, neon reflections in deep purple, cyan, and black asphalt." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBQpzdHlK69C7ju8n7aHlD7vWXao7OOxPTKu_5jBkT4fnimAq9vqS00IWk1VGybjLGxRHU0O_hQHhFh-lICmcd0WGZTs8kRwU42iI8RMU7d9t0fX5IUlM1kzWDa2GiN2wYE65QyNzQn4t623ZGqsmV0NGT3k0TPVV7tPU4D4Rz4qSuiCdBxIQoGLKDmFqYDR479AY9h8zMC7rISD-BjQkDIYxCteSUBbAKy3W-AqA"/>
+</div>
+</div>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface truncate max-w-[68px]">tokyo_drift</span>
+</button>
+<!-- Creator Story: arcana_3d -->
+<button aria-label="View story by arcana 3d" class="flex flex-col items-center gap-1.5 flex-shrink-0 group focus:outline-none">
+<div class="relative p-[2.5px] rounded-full bg-gradient-to-tr from-primary to-primary-container shadow-[0_0_10px_rgba(221,183,255,0.35)] group-active:scale-95 transition-transform">
+<div class="p-0.5 rounded-full bg-surface-container-lowest">
+<div class="w-15 h-15 rounded-full overflow-hidden bg-surface-container-high">
+<img class="w-full h-full object-cover rounded-full group-hover:scale-105 transition-transform duration-300" data-alt="3D digital artist working in a dark room with multiple glowing displays showing purple fluid simulations and fractal geometry." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBJR6uul_OQtrpZI4UiVvIjdfaDZJAtkb6_QgJ2f33qBe9CPQLVVfnmfcQGc33el9TR16JVqUPru4hstbXDnynQWFtuIL0V2HCF2wqdXVY5rfLg1Wxnj5N8N6-Nb3yR4sbvm6NtOHFA0UVG-4i0oY8XRnnhdgkiH7mrpsvMwAiGd77hK6PAs8MBNM5HP1ygih9p5B5EBUDjLNrqVeMXcMILzNgvoydH_JQQeNjn5g"/>
+</div>
+</div>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface truncate max-w-[68px]">arcana_3d</span>
+</button>
+<!-- Creator Story: sora.wav -->
+<button aria-label="View story by sora wav" class="flex flex-col items-center gap-1.5 flex-shrink-0 group focus:outline-none">
+<div class="relative p-[2px] rounded-full bg-surface-container-highest">
+<div class="p-0.5 rounded-full bg-surface-container-lowest">
+<div class="w-15 h-15 rounded-full overflow-hidden bg-surface-container-high">
+<img class="w-full h-full object-cover rounded-full group-hover:scale-105 transition-transform duration-300" data-alt="Music producer wearing oversized headphones, neon lilac acoustic panels in a dark mastering studio environment." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAjAL_Xvl4PEzP_wcg0L8dBQ3wGvVDUQYGtAKw6OK8N7X9ag82j4QWu-bnxq13q_TBnjYNy6X8CHlFyOFv2UEAwXRiraaWUBRwE1_hV0XXh7UUfSUoUkfbryn1Kvtyd5raZLtYa-TumeMgO4J9daxVCTJCDG3zyTORXk75LjrCcC0T24iCbTFgQ8PTJJOltoZWiDTpktwmpRZH7aWBlgGyQM6GvefwNklOxp2-urQ"/>
+</div>
+</div>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant truncate max-w-[68px]">sora.wav</span>
+</button>
+</div>
+</section>
+<!-- Feed Section -->
+<div class="flex flex-col gap-space-lg px-margin pb-space-xl">
+<!-- POST 1: Elena Noir (Neo-Tokyo Studio Post) -->
+<article class="flex flex-col bg-surface-container-low rounded-lg overflow-hidden shadow-[0_16px_36px_-8px_rgba(15,13,19,0.9)]">
+<!-- Post Header -->
+<div class="p-space-md flex items-center justify-between">
+<div class="flex items-center gap-space-sm min-w-0">
+<div class="relative p-0.5 rounded-full bg-gradient-to-tr from-secondary to-primary shadow-[0_0_8px_rgba(221,183,255,0.4)] flex-shrink-0">
+<div class="p-[1.5px] rounded-full bg-surface-container-lowest">
+<img class="w-9 h-9 rounded-full object-cover" data-alt="Close up face profile of Elena Noir with sculpted metallic purple eyeliner and sleek dark hair." src="https://lh3.googleusercontent.com/aida-public/AB6AXuChVR6eHQrkoAficGFwnxwILmMkYvj6K-Mn0oPZZYNmNXh26ZxaQIi3HrRb372XB7wC4SS8x9b_mxHEGroNQdt3CYjpXIkd7TdLTs1D4pidAAIaZAh6YjgSKVkqo7hSHRN-M_re-oHNeYJEaCoS5bmK2vwgE5vQcwLzG2A2cN8vMy3e4aKpAKoykOpjDnoybAjX82Golm9uJOOCJfVoIjMOa63VZf7kRZctmI9VAw"/>
+</div>
+</div>
+<div class="flex flex-col min-w-0">
+<div class="flex items-center gap-1">
+<span class="font-headline-sm text-body-md text-on-surface font-semibold truncate">elena.noir</span>
+<span class="material-symbols-outlined text-primary text-base" style="font-variation-settings: 'FILL' 1;">verified</span>
+<span class="font-label-sm text-label-sm text-outline">· 24m</span>
+</div>
+<div class="flex items-center gap-1 text-on-surface-variant">
+<span class="material-symbols-outlined text-xs text-tertiary">location_on</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant truncate">Neo-Tokyo Studio, Roppongi</span>
+</div>
+</div>
+</div>
+<button aria-label="More options" class="w-10 h-10 flex items-center justify-center text-on-surface-variant hover:text-on-surface rounded-full active:bg-surface-container-high/60 transition-colors">
+<span class="material-symbols-outlined">more_vert</span>
+</button>
+</div>
+<!-- Main Visual Container with Floating Badges -->
+<div class="relative w-full aspect-[4/5] bg-surface-container-lowest overflow-hidden group">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-[1.02]" data-alt="A captivating dark aesthetic cybernetic portrait in Neo-Tokyo studio; high fashion model draped in transparent smoked vinyl fabric with embedded glowing violet fiber-optic circuits, moody volcanic black studio background, deep atmospheric purple hazes, and sharp electric cyan specular rim light." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDIfVqBI6BEQLmjL60y9-Q8elVi5GartoGZJo2H0Xt34nPtH6UaejStFSFkGCP1p6VYrMeU2M08x5R4aRQT7O827lXCfSRefCDMBf1vl3HyLCWGET19MHGaaW3IwKw2JH80rcv82krXzFkT03Qg25njXwZVLfJbUYyQNjPYEXxPnfO2OmrgEXTcCvJ1sjOvMZl4uv85Fw-az23na16qM3dYx6ha4dphZ-mYTnU07w"/>
+<!-- Live Audio Track Tag -->
+<div class="absolute top-3 left-3 flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-surface-container-lowest/80 backdrop-blur-xl shadow-lg">
+<span class="material-symbols-outlined text-tertiary text-sm animate-spin" style="animation-duration: 4s;">album</span>
+<span class="font-label-sm text-label-sm text-on-surface tracking-wide">Sora · Lumina (Original Mix)</span>
+</div>
+<!-- Tagged Products / People Floating Trigger -->
+<button aria-label="View tagged creators" class="absolute bottom-3 left-3 w-8 h-8 rounded-full bg-surface-container-lowest/80 backdrop-blur-md flex items-center justify-center text-on-surface hover:text-primary transition-colors">
+<span class="material-symbols-outlined text-base">person</span>
+</button>
+<!-- Tap-To-Heart Animation Target Container (Hidden Overlay for double tap) -->
+<div class="absolute inset-0 flex items-center justify-center pointer-events-none opacity-0 scale-50 transition-all duration-300" id="heartBurstPost1">
+<span class="material-symbols-outlined text-secondary text-8xl drop-shadow-[0_0_32px_rgba(251,171,255,0.85)]" style="font-variation-settings: 'FILL' 1;">favorite</span>
+</div>
+</div>
+<!-- Post Interaction Bar -->
+<div class="p-space-md flex flex-col gap-space-sm bg-surface-container-low">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-xs">
+<!-- Like Button -->
+<button class="like-btn flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-surface-container hover:bg-surface-container-high transition-colors group" data-post-id="1">
+<span class="material-symbols-outlined text-xl text-secondary transition-transform group-active:scale-125" style="font-variation-settings: 'FILL' 1;">favorite</span>
+<span class="font-label-lg text-label-sm text-on-surface font-semibold like-count">18.4k</span>
+</button>
+<!-- Comment Button -->
+<button class="flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-surface-container hover:bg-surface-container-high transition-colors text-on-surface">
+<span class="material-symbols-outlined text-xl text-outline-variant">chat_bubble</span>
+<span class="font-label-lg text-label-sm font-semibold">492</span>
+</button>
+<!-- Ring Repost Button -->
+<button aria-label="Repost post" class="w-9 h-9 rounded-full bg-surface-container hover:bg-surface-container-high flex items-center justify-center text-on-surface-variant hover:text-primary transition-colors">
+<span class="material-symbols-outlined text-lg">sync</span>
+</button>
+<!-- Direct Share Button -->
+<button aria-label="Share post" class="w-9 h-9 rounded-full bg-surface-container hover:bg-surface-container-high flex items-center justify-center text-on-surface-variant hover:text-primary transition-colors">
+<span class="material-symbols-outlined text-lg">send</span>
+</button>
+</div>
+<!-- Bookmark Button -->
+<button aria-label="Save post" class="w-9 h-9 rounded-full bg-surface-container hover:bg-surface-container-high flex items-center justify-center text-on-surface-variant hover:text-primary transition-colors">
+<span class="material-symbols-outlined text-xl">bookmark_border</span>
+</button>
+</div>
+<!-- Caption Section -->
+<div class="flex flex-col gap-1">
+<p class="font-body-md text-body-sm text-on-surface leading-snug">
+<span class="font-semibold text-primary-fixed">elena.noir</span>
+            Descending deeper into the luminous nocturnal frequency. High-shutter studio frames calibrated at Roppongi midnight.
+          </p>
+<div class="flex flex-wrap gap-1.5 pt-0.5">
+<span class="font-label-sm text-label-sm text-tertiary hover:underline cursor-pointer">#ObsidianAesthetics</span>
+<span class="font-label-sm text-label-sm text-secondary hover:underline cursor-pointer">#CyberPulse</span>
+<span class="font-label-sm text-label-sm text-primary hover:underline cursor-pointer">#NeoTokyo</span>
+</div>
+</div>
+<!-- Comment Preview / Quick Add Field -->
+<div class="flex items-center gap-2 pt-space-2xs text-on-surface-variant">
+<div class="w-6 h-6 rounded-full overflow-hidden flex-shrink-0">
+<img class="w-full h-full object-cover" data-alt="Small circular avatar of currently logged in user smiling gently in subtle violet room backlight." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBUCBSxYroPZKgMILaCv6PH9OeZBRbe8xFyHRM36RfzQiIkTH-wIWC7BrsKbI5YLYyz_IUV04rSlqPqO3_GiTSxjsW4zz5Rnm3RLs2aKMKG2B2GzPw9cIvKsl_fNN_UGYxZtW900J30mN7IoQhqxqq5jphIbSoECmkNHgx2rBzwBuXuC-wyksdaz-Oc20VY3lL6o8gPGrVSQRbA36XSMy-yv2BzXTQHazgzNS-d8A"/>
+</div>
+<button class="flex-1 text-left font-body-sm text-body-sm text-outline hover:text-on-surface-variant transition-colors py-1">
+            Add a resonance to Elena...
+          </button>
+<div class="flex items-center gap-1.5 text-base">
+<button aria-label="Send flame reaction" class="hover:scale-110 active:scale-95 transition-transform">🔥</button>
+<button aria-label="Send sparkle reaction" class="hover:scale-110 active:scale-95 transition-transform">✨</button>
+<button aria-label="Send crystal reaction" class="hover:scale-110 active:scale-95 transition-transform">🔮</button>
+</div>
+</div>
+</div>
+</article>
+<!-- POST 2: Carousel Post by @kairo_synth (Holographic Crystal Art) -->
+<article class="flex flex-col bg-surface-container-low rounded-lg overflow-hidden shadow-[0_16px_36px_-8px_rgba(15,13,19,0.9)]">
+<!-- Post Header -->
+<div class="p-space-md flex items-center justify-between">
+<div class="flex items-center gap-space-sm min-w-0">
+<div class="relative p-0.5 rounded-full bg-gradient-to-tr from-tertiary to-primary-container shadow-[0_0_8px_rgba(76,215,246,0.4)] flex-shrink-0">
+<div class="p-[1.5px] rounded-full bg-surface-container-lowest">
+<img class="w-9 h-9 rounded-full object-cover" data-alt="Avatar profile shot of kairo synth wearing a geometric titanium neck choker in violet night light." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAWclzI0SxBBRmZvV7xSBRX4Z_qfFKsU8XcHkaAzG19XQz3c_FHP54aTANEpWkCNK-HlbJ3lGo70sMiilDS3GMIM4h1965pBSXIipIwe-l_AcNsUXmhq6erYoZRuYqYozLHvdjX6cMYKAB4_6FJxs_7Vyn3_biJgt3lDXrNE-w_2lR7Hll4PKVxMOrHgHSNXOOajLHjtRXew_myJwQU4o2dXqybG1b3JDNdSbwV8g"/>
+</div>
+</div>
+<div class="flex flex-col min-w-0">
+<div class="flex items-center gap-1">
+<span class="font-headline-sm text-body-md text-on-surface font-semibold truncate">kairo_synth</span>
+<span class="material-symbols-outlined text-primary text-base" style="font-variation-settings: 'FILL' 1;">verified</span>
+<span class="font-label-sm text-label-sm text-outline">· 2h</span>
+</div>
+<div class="flex items-center gap-1 text-on-surface-variant">
+<span class="material-symbols-outlined text-xs text-primary">auto_awesome</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant truncate">Holo-Lab 04 · Interactive Artifacts</span>
+</div>
+</div>
+</div>
+<button aria-label="More options" class="w-10 h-10 flex items-center justify-center text-on-surface-variant hover:text-on-surface rounded-full active:bg-surface-container-high/60 transition-colors">
+<span class="material-symbols-outlined">more_vert</span>
+</button>
+</div>
+<!-- Carousel Container -->
+<div class="relative w-full aspect-square bg-surface-container-lowest overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Ultra-detailed 3D rendering of an intricate floating obsidian crystalline fractal prism, dispersing iridescent ultraviolet and neon magenta internal light refractions, floating over deep black chrome water reflections with glowing purple energy rings." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCht6pXou25ZgMm-7G6og1O7JwJT8G1bKzuOctUk0w5XiMLMWx-EgtDtqcGokLaGulaoSmjJoqJRf12JIDKacFSVuvI7mjte3xINDDzqszj5jKlHHaSc8FqliEa8LgDDjlVwrSeU7VVsQFaX3lwhwxcsiTEdVcTcwNaiGy7yAkVNUgpGUYvotgJXRfMjj7JmFx4-LhXnsLGS09TRNmbG___9Pw4ulSdJw7I05naOw"/>
+<!-- Top Right Slide Counter Pill -->
+<div class="absolute top-3 right-3 px-2.5 py-1 rounded-full bg-surface-container-lowest/80 backdrop-blur-md flex items-center gap-1 text-on-surface shadow-md">
+<span class="font-label-sm text-label-sm font-semibold tracking-wider">1/3</span>
+</div>
+<!-- Swipe Indicator Dots Overlay -->
+<div class="absolute bottom-3 left-1/2 -translate-x-1/2 flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-surface-container-lowest/70 backdrop-blur-md">
+<span class="w-2 h-2 rounded-full bg-primary shadow-[0_0_6px_#ddb7ff]"></span>
+<span class="w-1.5 h-1.5 rounded-full bg-on-surface/30"></span>
+<span class="w-1.5 h-1.5 rounded-full bg-on-surface/30"></span>
+</div>
+</div>
+<!-- Carousel Interaction Bar -->
+<div class="p-space-md flex flex-col gap-space-sm bg-surface-container-low">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-xs">
+<!-- Interactive Like -->
+<button class="like-btn flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-surface-container hover:bg-surface-container-high transition-colors group" data-post-id="2">
+<span class="material-symbols-outlined text-xl text-outline-variant group-active:text-secondary group-active:scale-125 transition-all">favorite</span>
+<span class="font-label-lg text-label-sm text-on-surface font-semibold like-count">31.2k</span>
+</button>
+<!-- Comments -->
+<button class="flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-surface-container hover:bg-surface-container-high transition-colors text-on-surface">
+<span class="material-symbols-outlined text-xl text-outline-variant">chat_bubble</span>
+<span class="font-label-lg text-label-sm font-semibold">1,084</span>
+</button>
+<!-- Repost -->
+<button aria-label="Repost post" class="w-9 h-9 rounded-full bg-surface-container hover:bg-surface-container-high flex items-center justify-center text-on-surface-variant hover:text-primary transition-colors">
+<span class="material-symbols-outlined text-lg">sync</span>
+</button>
+<!-- Share -->
+<button aria-label="Share post" class="w-9 h-9 rounded-full bg-surface-container hover:bg-surface-container-high flex items-center justify-center text-on-surface-variant hover:text-primary transition-colors">
+<span class="material-symbols-outlined text-lg">send</span>
+</button>
+</div>
+<!-- Save -->
+<button aria-label="Save post" class="w-9 h-9 rounded-full bg-surface-container hover:bg-surface-container-high flex items-center justify-center text-on-surface-variant hover:text-primary transition-colors">
+<span class="material-symbols-outlined text-xl">bookmark_border</span>
+</button>
+</div>
+<!-- Post Caption -->
+<div class="flex flex-col gap-1">
+<p class="font-body-md text-body-sm text-on-surface leading-snug">
+<span class="font-semibold text-primary-fixed">kairo_synth</span>
+            Form 09: 'Prism of Starlight'. Synthesized utilizing real-time ray-traced audio reactivity. Swipe for the uncompressed core mesh rendering.
+          </p>
+<div class="flex flex-wrap gap-1.5 pt-0.5">
+<span class="font-label-sm text-label-sm text-tertiary hover:underline cursor-pointer">#3DArt</span>
+<span class="font-label-sm text-label-sm text-primary hover:underline cursor-pointer">#Procedural</span>
+<span class="font-label-sm text-label-sm text-secondary hover:underline cursor-pointer">#Hologram</span>
+</div>
+</div>
+<button class="text-left font-label-sm text-label-sm text-outline hover:text-on-surface-variant transition-colors pt-1">
+          View all 1,084 comments
+        </button>
+</div>
+</article>
+<!-- Moment of Delight: End of Catch-up Notification Banner -->
+<div class="flex flex-col items-center justify-center text-center p-space-lg rounded-lg bg-surface-container-lowest/60 backdrop-blur-xl relative overflow-hidden">
+<div class="absolute -top-12 -left-12 w-36 h-36 rounded-full bg-primary/10 blur-2xl pointer-events-none"></div>
+<div class="absolute -bottom-12 -right-12 w-36 h-36 rounded-full bg-secondary/10 blur-2xl pointer-events-none"></div>
+<div class="w-12 h-12 rounded-full bg-gradient-to-tr from-primary-container to-secondary flex items-center justify-center text-on-secondary mb-space-sm shadow-[0_0_20px_rgba(183,109,255,0.4)]">
+<span class="material-symbols-outlined text-2xl font-bold">check</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-semibold">You're All Caught Up</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant max-w-xs mt-1">
+        You've experienced all new transmissions from your nocturnal circle for now.
+      </p>
+<button class="mt-space-md px-6 py-2.5 rounded-full bg-gradient-to-r from-primary-container to-secondary text-on-secondary font-label-lg text-label-sm font-semibold shadow-[0_8px_24px_rgba(168,85,247,0.35)] hover:scale-105 active:scale-95 transition-all">
+        Explore Ambient Discoveries
+      </button>
+</div>
+</div>
+</div>
+<script>
+  document.querySelectorAll('.like-btn').forEach(btn => {
+    btn.addEventListener('click', function() {
+      const icon = this.querySelector('.material-symbols-outlined');
+      const countEl = this.querySelector('.like-count');
+      const isLiked = icon.style.fontVariationSettings && icon.style.fontVariationSettings.includes("'FILL' 1");
+      
+      if (isLiked) {
+        icon.style.fontVariationSettings = "'FILL' 0";
+        icon.classList.remove('text-secondary');
+        icon.classList.add('text-outline-variant');
+      } else {
+        icon.style.fontVariationSettings = "'FILL' 1";
+        icon.classList.remove('text-outline-variant');
+        icon.classList.add('text-secondary');
+        
+        // Haptic-like visual micro interaction
+        this.classList.add('scale-110');
+        setTimeout(() => this.classList.remove('scale-110'), 200);
+      }
+    });
+  });
+</script></main><nav class="fixed bottom-0 w-full z-50 pb-safe pointer-events-none" data-active-classes="text-primary after:content-[''] after:w-1 after:h-1 after:bg-primary after:rounded-full after:shadow-[0_0_8px_#ddb7ff] after:absolute after:bottom-1"><div class="px-margin pb-space-sm pt-space-2xs max-w-md mx-auto"><div class="pointer-events-auto h-16 rounded-full bg-surface-container-lowest/85 backdrop-blur-2xl px-space-sm flex items-center justify-between shadow-[0_12px_32px_-4px_rgba(183,109,255,0.25),0_0_0_1px_rgba(221,183,255,0.15)]"><a aria-current="page" class="relative flex flex-col items-center justify-center w-12 h-12 transition-all gap-0.5 text-primary after:content-[''] after:w-1 after:h-1 after:bg-primary after:rounded-full after:shadow-[0_0_8px_#ddb7ff] after:absolute after:bottom-1" data-path="home-feed" href="#"><span class="material-symbols-outlined text-2xl">home</span><span class="font-label-sm text-[10px] leading-tight">Home</span></a><a class="relative flex flex-col items-center justify-center w-12 h-12 text-on-surface-variant hover:text-on-surface transition-all gap-0.5" data-path="explore-search" href="#"><span class="material-symbols-outlined text-2xl">search</span><span class="font-label-sm text-[10px] leading-tight">Explore</span></a><div class="relative -top-3.5 flex items-center justify-center"><a class="w-13 h-13 rounded-full bg-gradient-to-tr from-inverse-primary via-primary-container to-secondary p-0.5 shadow-[0_0_24px_rgba(183,109,255,0.65)] hover:scale-105 active:scale-95 transition-transform flex items-center justify-center" data-path="create-post" href="#"><div class="w-full h-full rounded-full bg-surface-container-lowest/80 flex items-center justify-center"><span class="material-symbols-outlined text-primary text-3xl font-bold">add</span></div></a></div><a class="relative flex flex-col items-center justify-center w-12 h-12 text-on-surface-variant hover:text-on-surface transition-all gap-0.5" data-path="reels-feed" href="#"><span class="material-symbols-outlined text-2xl">movie</span><span class="font-label-sm text-[10px] leading-tight">Reels</span></a><a class="relative flex flex-col items-center justify-center w-12 h-12 text-on-surface-variant hover:text-on-surface transition-all gap-0.5" data-path="profile-hub" href="#"><div class="p-[1.5px] rounded-full bg-gradient-to-tr from-tertiary via-primary to-secondary shadow-[0_0_8px_rgba(221,183,255,0.4)]"><img alt="Profile avatar" class="w-5 h-5 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuADCSOFbw_wHxgnamhs6Z5tF3AUrW_ydjStPM_OiPf077smJZ5br-C1Q-9DXzTk4SvnEZCLk_HNxmmq66xoz2vjGbA13r3ZnfOaM9KbybhX3qTBHKJ_V0UwPxlTtN2BQKgezxWX6iKQhHTb0yeSn0cxw82pen6QUjoW2lyAOZpbL9PdjyKozM_IjHRzN25svxmKFjvPFiXDeImmqJ_866LEcWI-SHSNRwyS-UJ6Iw"/></div><span class="font-label-sm text-[10px] leading-tight">Profile</span></a></div><div class="w-full flex justify-center pt-space-xs"><div class="w-9 h-1 rounded-full bg-on-surface/20"></div></div></div></nav></body></html>
+
+<!-- Reels Video -->
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_tab" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700&amp;family=Outfit:wght@600;700&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { colors: { "primary-container": "#b76dff", "surface-variant": "#36343a", "on-error": "#690005", "on-tertiary-fixed": "#001f26", "on-secondary-container": "#ffd8fd", "on-tertiary": "#003640", "on-secondary": "#580065", "surface": "#141318", "on-secondary-fixed": "#36003e", "tertiary-fixed-dim": "#4cd7f6", "outline-variant": "#4d4354", "surface-tint": "#ddb7ff", "inverse-on-surface": "#312f35", "tertiary-fixed": "#acedff", "on-primary-fixed": "#2c0051", "on-tertiary-container": "#002f38", "inverse-primary": "#842bd2", "secondary": "#fbabff", "secondary-container": "#ae05c6", "error": "#ffb4ab", "on-error-container": "#ffdad6", "on-primary": "#490080", "secondary-fixed": "#ffd6fd", "background": "#141318", "surface-container-low": "#1c1b20", "on-surface-variant": "#cfc2d6", "on-tertiary-fixed-variant": "#004e5c", "primary-fixed-dim": "#ddb7ff", "inverse-surface": "#e6e1e8", "on-secondary-fixed-variant": "#7c008e", "primary": "#ddb7ff", "on-primary-container": "#400071", "surface-container-highest": "#36343a", "tertiary": "#4cd7f6", "on-surface": "#e6e1e8", "outline": "#988d9f", "primary-fixed": "#f0dbff", "on-primary-fixed-variant": "#6900b3", "tertiary-container": "#009eb9", "surface-container-lowest": "#0f0d13", "secondary-fixed-dim": "#fbabff", "surface-container": "#201f24", "surface-container-high": "#2b292f", "surface-bright": "#3a383e", "surface-dim": "#141318", "on-background": "#e6e1e8", "error-container": "#93000a" }, borderRadius: { "DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px" }, spacing: { "space-xl": "2rem", "space-xs": "0.5rem", "space-md": "1rem", "space-2xl": "3rem", "space-lg": "1.5rem", "gutter-desktop": "1.5rem", "margin": "1rem", "space-sm": "0.75rem", "space-2xs": "0.25rem", "margin-desktop": "2.5rem", "gutter": "1rem" }, fontFamily: { "label-lg": ["Inter"], "headline-lg-mobile": ["Outfit"], "headline-sm": ["Outfit"], "headline-lg": ["Outfit"], "body-md": ["Plus Jakarta Sans"], "label-sm": ["Inter"], "body-sm": ["Plus Jakarta Sans"], "display-lg-mobile": ["Outfit"], "body-lg": ["Plus Jakarta Sans"], "label-md": ["Inter"], "display-lg": ["Outfit"] }, fontSize: { "label-lg": ["0.875rem", { lineHeight: "1.25rem", letterSpacing: "0.02em", fontWeight: "600" }], "headline-lg-mobile": ["1.5rem", { lineHeight: "2rem", letterSpacing: "-0.015em", fontWeight: "600" }], "headline-sm": ["1.25rem", { lineHeight: "1.75rem", letterSpacing: "-0.01em", fontWeight: "600" }], "headline-lg": ["2rem", { lineHeight: "2.5rem", letterSpacing: "-0.02em", fontWeight: "600" }], "body-md": ["0.9375rem", { lineHeight: "1.5rem", letterSpacing: "0.005em", fontWeight: "400" }], "label-sm": ["0.6875rem", { lineHeight: "0.875rem", letterSpacing: "0.04em", fontWeight: "500" }], "body-sm": ["0.8125rem", { lineHeight: "1.25rem", letterSpacing: "0.01em", fontWeight: "400" }], "display-lg-mobile": ["2.25rem", { lineHeight: "2.75rem", letterSpacing: "-0.02em", fontWeight: "700" }], "body-lg": ["1.125rem", { lineHeight: "1.75rem", letterSpacing: "0em", fontWeight: "400" }], "label-md": ["0.75rem", { lineHeight: "1rem", letterSpacing: "0.03em", fontWeight: "600" }], "display-lg": ["3.5rem", { lineHeight: "4rem", letterSpacing: "-0.03em", fontWeight: "700" }] } } } };</script><style>@layer base { html, body { margin: 0; padding: 0; } .pb-safe { padding-bottom: env(safe-area-inset-bottom, 0px); } .pt-safe { padding-top: env(safe-area-inset-top, 0px); } main > :first-child { margin-top: 0 !important; } main > :last-child { margin-bottom: 0 !important; } } ::-webkit-scrollbar { display: none; }</style></head><body class="bg-surface font-body-md text-on-surface min-h-screen flex flex-col antialiased selection:bg-primary/30 selection:text-primary"><header class="fixed top-0 w-full z-50 bg-surface-container-lowest/80 backdrop-blur-xl shadow-[0_4px_24px_rgba(0,0,0,0.4)]"><div class="pt-safe"><div class="h-6 px-margin flex items-center justify-between text-on-surface-variant font-label-sm text-label-sm"><span class="font-semibold text-on-surface tracking-tight">9:41</span><div class="flex items-center gap-space-2xs"><span class="material-symbols-outlined text-sm">signal_cellular_alt</span><span class="material-symbols-outlined text-sm">wifi</span><span class="material-symbols-outlined text-sm rotate-90">battery_full</span></div></div></div><div class="h-16 px-margin flex items-center justify-between"><div class="flex items-center gap-space-xs"><img alt="RINGRAM Emblem" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrD6eyEMxIyz4fPD8mu5BMcSsgzQh9vpWTeNuSdA-AR8Dmex4nMqOWi-0Ax4cXmBWtBAhSFrgn1A-hZf2miW2xINxkkUELZFXIuvLdiJLLQku5QeHtj-KGdDnJ8Zz2ZtPpoPLeEuBjkFOsCDoQVf5DkOGrXhXILRppxMnONq-pw4vfvfegi5h-coreZSP83B6JPa8eiOb24E71Q_wXfrnM47fqx-HhTB4NPFfjtYUjA"/><div class="flex flex-col"><span class="font-headline-lg-mobile text-headline-lg-mobile tracking-wider uppercase font-bold text-transparent bg-clip-text bg-gradient-to-r from-primary via-secondary to-primary-container leading-none">RINGRAM</span><span class="font-label-sm text-label-sm text-primary/80 tracking-widest uppercase hidden">Reels Feed</span></div></div><div class="flex items-center gap-space-2xs"><button aria-label="Notifications" class="relative w-11 h-11 flex items-center justify-center rounded-full text-on-surface hover:text-primary transition-colors hover:bg-surface-container-high/50"><span class="material-symbols-outlined text-2xl">notifications</span><span class="absolute top-2.5 right-2.5 w-2 h-2 rounded-full bg-primary ring-2 ring-surface-container-lowest shadow-[0_0_8px_#ddb7ff]"></span></button><button aria-label="Messages" class="relative w-11 h-11 flex items-center justify-center rounded-full text-on-surface hover:text-primary transition-colors hover:bg-surface-container-high/50"><span class="material-symbols-outlined text-2xl">send</span></button><div class="pl-space-2xs"><img alt="Profile" class="w-8 h-8 rounded-full object-cover ring-2 ring-primary/40 shadow-[0_0_10px_rgba(221,183,255,0.25)]" src="https://lh3.googleusercontent.com/aida-public/AB6AXuADCSOFbw_wHxgnamhs6Z5tF3AUrW_ydjStPM_OiPf077smJZ5br-C1Q-9DXzTk4SvnEZCLk_HNxmmq66xoz2vjGbA13r3ZnfOaM9KbybhX3qTBHKJ_V0UwPxlTtN2BQKgezxWX6iKQhHTb0yeSn0cxw82pen6QUjoW2lyAOZpbL9PdjyKozM_IjHRzN25svxmKFjvPFiXDeImmqJ_866LEcWI-SHSNRwyS-UJ6Iw"/></div></div></div></header><main class="flex-1 flex flex-col relative w-full pt-16 pb-28 bg-surface"><div class="flex flex-col w-full relative select-none overflow-hidden" id="reel-container">
+<!-- Immersive Vertical Video Simulation Canvas -->
+<div class="relative w-full rounded-2xl overflow-hidden shadow-2xl bg-surface-container-lowest" style="height: calc(100vh - 176px);">
+<!-- Background Video Poster Image -->
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 scale-100" data-alt="Cinematic night shot in Tokyo Shinjuku rooftop under neon violet rainfall. A stylish streetwear model wearing an iridescent chrome reflective bomber jacket looks towards luminous cyberpunk skyscrapers glowing in deep magenta, electric purple, and cyan. Puddles reflect high-intensity violet and amethyst light trails with atmospheric volumetric mist, 8k resolution, cinematic lighting, dramatic bokeh and anamorphic lens flare." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuANnP4gCviHtfJNcfDdBXnq6ETpgzwiWqves0G3Prp7jTb29AGK-WgCv0_xBRF2x_Kg2SGsiPihOc3ZKXGqCcU1SPZ4BinSvqu3ktoL8F_Z2y7Y7EtqPxmdlAasXIGJmfuGyElclZMgZIVNVap2PrXmMsWD8EFGVyD7_HfgmfPbHY4sUCMS8gPA1V4BoP5ZVoYy3xW0muWJxG7Hi0kSBh3XavnMKHGuqQrTMYKplg');">
+</div>
+<!-- Multi-tier Obsidian Scrim Gradients for contrast -->
+<div class="absolute inset-0 bg-gradient-to-b from-surface-container-lowest/80 via-transparent to-surface-container-lowest/95 pointer-events-none"></div>
+<div class="absolute inset-x-0 bottom-0 h-72 bg-gradient-to-t from-surface-container-lowest via-surface-container-lowest/70 to-transparent pointer-events-none"></div>
+<!-- Top Tab Navigation Overlay -->
+<div class="absolute top-4 inset-x-0 z-20 flex items-center justify-between px-space-md">
+<div class="flex items-center gap-space-lg mx-auto">
+<button class="font-label-lg text-label-lg text-on-surface-variant/70 hover:text-on-surface transition-all tracking-wide" id="tab-following">
+          Following
+        </button>
+<button class="relative font-label-lg text-label-lg text-on-surface font-bold tracking-wide flex flex-col items-center" id="tab-ring">
+<span>Ring Feed</span>
+<span class="w-5 h-1 bg-gradient-to-r from-primary to-secondary rounded-full mt-1 shadow-[0_0_12px_#ddb7ff]"></span>
+</button>
+</div>
+<button class="absolute right-4 w-9 h-9 rounded-full bg-surface-container-lowest/40 backdrop-blur-md flex items-center justify-center text-on-surface hover:text-primary transition-colors">
+<span class="material-symbols-outlined text-xl">camera_alt</span>
+</button>
+</div>
+<!-- Double Tap Heart Delight Particle Spawner Anchor -->
+<div class="absolute inset-0 z-10 flex items-center justify-center pointer-events-auto" id="tap-target">
+<div class="opacity-0 scale-50 transition-all duration-300 pointer-events-none text-secondary" id="big-heart">
+<span class="material-symbols-outlined text-7xl drop-shadow-[0_0_24px_rgba(251,171,255,0.9)]" style="font-variation-settings: 'FILL' 1;">favorite</span>
+</div>
+</div>
+<!-- Right-Side Floating Interaction Dock -->
+<div class="absolute right-3 bottom-14 z-20 flex flex-col items-center gap-space-md pointer-events-auto">
+<!-- Creator Avatar with Glowing Ring and Follow Plus -->
+<div class="relative flex flex-col items-center mb-1">
+<div class="w-12 h-12 rounded-full p-[2px] bg-gradient-to-tr from-tertiary via-primary to-secondary shadow-[0_0_16px_rgba(221,183,255,0.7)] animate-pulse">
+<img class="w-full h-full rounded-full object-cover" data-alt="Extreme close-up portrait avatar of a young female cybernetic digital artist with sleek neon violet tinted hair, soft ultraviolet ambient lighting on obsidian skin, futuristic editorial fashion." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAEFcQY7mmim2OKmLDi9AlEvCB49m2naiMYpCWJCkc0z-RoGmO6B0SI1jyy5nGixWYRAWkp3J5_7FnpAwi5fUtoNrsqFI0ioc480aZZWHmwTsH7G-AvhseCDy3V5HhTb2P9qXsLagLLomCCSwd7jidG3zWoVmNe0gROE0Cnkt0q-SOPzCXiOGKuktuS4sXR1W_mjabX2olhMhYGoFMpYkWIU9F6pSf6bFwD9PFjjQ"/>
+</div>
+<button class="absolute -bottom-1.5 w-5 h-5 rounded-full bg-gradient-to-r from-primary-container to-secondary flex items-center justify-center text-on-primary shadow-[0_0_8px_#b76dff] hover:scale-110 active:scale-90 transition-transform" id="follow-btn">
+<span class="material-symbols-outlined text-sm font-bold leading-none" id="follow-icon">add</span>
+</button>
+</div>
+<!-- Like Button -->
+<div class="flex flex-col items-center gap-0.5">
+<button class="w-11 h-11 rounded-full bg-surface-container-lowest/45 backdrop-blur-xl flex items-center justify-center text-on-surface hover:text-secondary active:scale-125 transition-all shadow-[0_4px_16px_rgba(0,0,0,0.4)]" id="like-btn">
+<span class="material-symbols-outlined text-2xl transition-colors" id="like-icon">favorite</span>
+</button>
+<span class="font-label-sm text-label-sm text-on-surface tracking-tight" id="like-count">248.6K</span>
+</div>
+<!-- Comments Button -->
+<div class="flex flex-col items-center gap-0.5">
+<button class="w-11 h-11 rounded-full bg-surface-container-lowest/45 backdrop-blur-xl flex items-center justify-center text-on-surface hover:text-primary active:scale-95 transition-all shadow-[0_4px_16px_rgba(0,0,0,0.4)]" id="comment-btn">
+<span class="material-symbols-outlined text-2xl">chat_bubble</span>
+</button>
+<span class="font-label-sm text-label-sm text-on-surface tracking-tight">3,120</span>
+</div>
+<!-- Ring Remix / Repost -->
+<div class="flex flex-col items-center gap-0.5">
+<button class="w-11 h-11 rounded-full bg-surface-container-lowest/45 backdrop-blur-xl flex items-center justify-center text-on-surface hover:text-tertiary active:scale-95 transition-all shadow-[0_4px_16px_rgba(0,0,0,0.4)]">
+<span class="material-symbols-outlined text-2xl">sync_saved_locally</span>
+</button>
+<span class="font-label-sm text-label-sm text-on-surface tracking-tight">14.2K</span>
+</div>
+<!-- Share Button -->
+<div class="flex flex-col items-center gap-0.5">
+<button class="w-11 h-11 rounded-full bg-surface-container-lowest/45 backdrop-blur-xl flex items-center justify-center text-on-surface hover:text-primary-fixed-dim active:scale-95 transition-all shadow-[0_4px_16px_rgba(0,0,0,0.4)]">
+<span class="material-symbols-outlined text-2xl">send</span>
+</button>
+<span class="font-label-sm text-label-sm text-on-surface tracking-tight">Share</span>
+</div>
+<!-- Spinning Glowing Vinyl Disc with Dynamic Musical Sparks -->
+<div class="relative pt-1 flex items-center justify-center">
+<!-- Floating Animated Note particles -->
+<div class="absolute -top-3 right-1 text-tertiary-fixed opacity-70 animate-bounce pointer-events-none">
+<span class="material-symbols-outlined text-xs">music_note</span>
+</div>
+<div class="w-10 h-10 rounded-full bg-surface-container-lowest/90 p-1 ring-1 ring-primary/40 shadow-[0_0_14px_rgba(221,183,255,0.4)] flex items-center justify-center">
+<div class="w-full h-full rounded-full bg-surface-container-highest animate-[spin_4s_linear_infinite] flex items-center justify-center overflow-hidden">
+<img class="w-full h-full object-cover rounded-full" data-alt="Abstract psychedelic iridescent record album artwork glowing in purple and electric cyan concentric waveforms." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBRC1gAFkMaB35IlrLB7YihLJhrgb1jS3elvWuTJxQqCl1P_JmCKXmbsZ2NeB7FHHuqZLQ7jTKUABFu2OIPLtk448uUe2b_f98o3TP-ECkQiw5GHUqkHo2KoZvujQhUCT_IN9_eUMES36U-xSjtzBVpDupNgkedNAKb7xeFarscoXFGqmhN09a7899B_ID6bE1HNc7LlgVg8cGpQWZml8QHeRlLwz6o4sxZcL7oEg"/>
+</div>
+</div>
+</div>
+</div>
+<!-- Bottom Content Overlay Panel -->
+<div class="absolute bottom-3 inset-x-0 z-20 px-space-md pr-16 flex flex-col gap-space-xs pointer-events-auto">
+<!-- Creator Identity & Tag -->
+<div class="flex items-center gap-space-2xs">
+<span class="font-headline-sm text-headline-sm text-on-surface font-bold tracking-tight">@solaris_core</span>
+<span class="material-symbols-outlined text-secondary text-base leading-none" style="font-variation-settings: 'FILL' 1;">verified</span>
+<span class="ml-space-2xs text-[10px] font-label-sm px-2 py-0.5 rounded-full bg-primary/20 text-primary-fixed-dim uppercase tracking-wider">Creator</span>
+</div>
+<!-- Captivating Narrative & Expandable Caption -->
+<div class="font-body-md text-body-md text-on-surface/90 leading-snug line-clamp-2" id="caption-box">
+        Late night sessions in the neon rain 🌧️✨ Immersed inside Tokyo's twilight glow.
+        <span class="text-tertiary-fixed-dim font-medium">#ringram</span>
+<span class="text-primary font-medium">#visuals</span>
+<span class="text-secondary font-medium">#tokyonight</span>
+</div>
+<button class="self-start text-xs font-label-md text-on-surface-variant hover:text-on-surface -mt-1 transition-colors" id="more-btn">
+        ...more
+      </button>
+<!-- Glass Audio Ticker Pill -->
+<div class="mt-space-2xs inline-flex items-center gap-space-2xs px-3 py-1.5 rounded-full bg-surface-container-low/60 backdrop-blur-md max-w-xs shadow-[0_4px_16px_rgba(0,0,0,0.3)]">
+<span class="material-symbols-outlined text-tertiary text-sm animate-pulse">graphic_eq</span>
+<div class="overflow-hidden whitespace-nowrap w-44">
+<span class="inline-block font-label-sm text-label-sm text-on-surface-variant tracking-normal animate-[marquee_10s_linear_infinite]">
+            Solaris • Midnight Chroma (Official Audio) • Solaris • Midnight Chroma
+          </span>
+</div>
+</div>
+</div>
+<!-- Neon Purple Bottom Scrub Progress Indicator -->
+<div class="absolute bottom-0 inset-x-0 h-1 bg-surface-container-highest/60 z-30">
+<div class="h-full bg-gradient-to-r from-primary via-secondary to-tertiary shadow-[0_0_10px_#ddb7ff] w-1/3 transition-all duration-200" id="scrub-bar"></div>
+</div>
+</div>
+</div>
+<script>
+  (function () {
+    const tapTarget = document.getElementById('tap-target');
+    const bigHeart = document.getElementById('big-heart');
+    const likeBtn = document.getElementById('like-btn');
+    const likeIcon = document.getElementById('like-icon');
+    const likeCount = document.getElementById('like-count');
+    const followBtn = document.getElementById('follow-btn');
+    const followIcon = document.getElementById('follow-icon');
+    const scrubBar = document.getElementById('scrub-bar');
+    const captionBox = document.getElementById('caption-box');
+    const moreBtn = document.getElementById('more-btn');
+
+    let liked = false;
+    let followed = false;
+    let count = 248600;
+
+    function triggerLikeAnimation() {
+      if (!liked) {
+        liked = true;
+        count++;
+        likeCount.textContent = (count / 1000).toFixed(1) + 'K';
+        likeIcon.style.fontVariationSettings = "'FILL' 1";
+        likeIcon.classList.add('text-secondary');
+      }
+
+      bigHeart.classList.remove('opacity-0', 'scale-50');
+      bigHeart.classList.add('opacity-100', 'scale-125');
+
+      setTimeout(() => {
+        bigHeart.classList.remove('scale-125');
+        bigHeart.classList.add('scale-100');
+      }, 150);
+
+      setTimeout(() => {
+        bigHeart.classList.remove('opacity-100', 'scale-100');
+        bigHeart.classList.add('opacity-0', 'scale-50');
+      }, 650);
+    }
+
+    let lastTap = 0;
+    tapTarget.addEventListener('click', (e) => {
+      const now = new Date().getTime();
+      const timesince = now - lastTap;
+      if (timesince < 300 && timesince > 0) {
+        triggerLikeAnimation();
+      }
+      lastTap = new Date().getTime();
+    });
+
+    likeBtn.addEventListener('click', () => {
+      liked = !liked;
+      if (liked) {
+        count++;
+        likeIcon.style.fontVariationSettings = "'FILL' 1";
+        likeIcon.classList.add('text-secondary');
+      } else {
+        count--;
+        likeIcon.style.fontVariationSettings = "'FILL' 0";
+        likeIcon.classList.remove('text-secondary');
+      }
+      likeCount.textContent = (count / 1000).toFixed(1) + 'K';
+    });
+
+    followBtn.addEventListener('click', (e) => {
+      e.stopPropagation();
+      followed = !followed;
+      if (followed) {
+        followIcon.textContent = 'check';
+        followBtn.classList.remove('bg-gradient-to-r', 'from-primary-container', 'to-secondary');
+        followBtn.classList.add('bg-tertiary-container', 'text-on-tertiary-container');
+      } else {
+        followIcon.textContent = 'add';
+        followBtn.classList.remove('bg-tertiary-container', 'text-on-tertiary-container');
+        followBtn.classList.add('bg-gradient-to-r', 'from-primary-container', 'to-secondary');
+      }
+    });
+
+    moreBtn.addEventListener('click', () => {
+      if (captionBox.classList.contains('line-clamp-2')) {
+        captionBox.classList.remove('line-clamp-2');
+        moreBtn.textContent = 'less';
+      } else {
+        captionBox.classList.add('line-clamp-2');
+        moreBtn.textContent = '...more';
+      }
+    });
+
+    let progress = 33;
+    setInterval(() => {
+      progress = (progress + 0.4) % 100;
+      scrubBar.style.width = progress + '%';
+    }, 150);
+  })();
+</script></main><nav class="fixed bottom-0 w-full z-50 pb-safe pointer-events-none" data-active-classes="text-primary after:content-[''] after:w-1 after:h-1 after:bg-primary after:rounded-full after:shadow-[0_0_8px_#ddb7ff] after:absolute after:bottom-1"><div class="px-margin pb-space-sm pt-space-2xs max-w-md mx-auto"><div class="pointer-events-auto h-16 rounded-full bg-surface-container-lowest/85 backdrop-blur-2xl px-space-sm flex items-center justify-between shadow-[0_12px_32px_-4px_rgba(183,109,255,0.25),0_0_0_1px_rgba(221,183,255,0.15)]"><a class="relative flex flex-col items-center justify-center w-12 h-12 text-on-surface-variant hover:text-on-surface transition-all gap-0.5" data-path="home-feed" href="#"><span class="material-symbols-outlined text-2xl">home</span><span class="font-label-sm text-[10px] leading-tight">Home</span></a><a class="relative flex flex-col items-center justify-center w-12 h-12 text-on-surface-variant hover:text-on-surface transition-all gap-0.5" data-path="explore-search" href="#"><span class="material-symbols-outlined text-2xl">search</span><span class="font-label-sm text-[10px] leading-tight">Explore</span></a><div class="relative -top-3.5 flex items-center justify-center"><a class="w-13 h-13 rounded-full bg-gradient-to-tr from-inverse-primary via-primary-container to-secondary p-0.5 shadow-[0_0_24px_rgba(183,109,255,0.65)] hover:scale-105 active:scale-95 transition-transform flex items-center justify-center" data-path="create-post" href="#"><div class="w-full h-full rounded-full bg-surface-container-lowest/80 flex items-center justify-center"><span class="material-symbols-outlined text-primary text-3xl font-bold">add</span></div></a></div><a aria-current="page" class="relative flex flex-col items-center justify-center w-12 h-12 transition-all gap-0.5 text-primary after:content-[''] after:w-1 after:h-1 after:bg-primary after:rounded-full after:shadow-[0_0_8px_#ddb7ff] after:absolute after:bottom-1" data-path="reels-feed" href="#"><span class="material-symbols-outlined text-2xl">movie</span><span class="font-label-sm text-[10px] leading-tight">Reels</span></a><a class="relative flex flex-col items-center justify-center w-12 h-12 text-on-surface-variant hover:text-on-surface transition-all gap-0.5" data-path="profile-hub" href="#"><div class="p-[1.5px] rounded-full bg-gradient-to-tr from-tertiary via-primary to-secondary shadow-[0_0_8px_rgba(221,183,255,0.4)]"><img alt="Profile avatar" class="w-5 h-5 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuADCSOFbw_wHxgnamhs6Z5tF3AUrW_ydjStPM_OiPf077smJZ5br-C1Q-9DXzTk4SvnEZCLk_HNxmmq66xoz2vjGbA13r3ZnfOaM9KbybhX3qTBHKJ_V0UwPxlTtN2BQKgezxWX6iKQhHTb0yeSn0cxw82pen6QUjoW2lyAOZpbL9PdjyKozM_IjHRzN25svxmKFjvPFiXDeImmqJ_866LEcWI-SHSNRwyS-UJ6Iw"/></div><span class="font-label-sm text-[10px] leading-tight">Profile</span></a></div><div class="w-full flex justify-center pt-space-xs"><div class="w-9 h-1 rounded-full bg-on-surface/20"></div></div></div></nav></body></html>
+
+<!-- Upload & Create Studio -->
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_stack" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700&amp;family=Outfit:wght@600;700&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { colors: { "primary-container": "#b76dff", "surface-variant": "#36343a", "on-error": "#690005", "on-tertiary-fixed": "#001f26", "on-secondary-container": "#ffd8fd", "on-tertiary": "#003640", "on-secondary": "#580065", "surface": "#141318", "on-secondary-fixed": "#36003e", "tertiary-fixed-dim": "#4cd7f6", "outline-variant": "#4d4354", "surface-tint": "#ddb7ff", "inverse-on-surface": "#312f35", "tertiary-fixed": "#acedff", "on-primary-fixed": "#2c0051", "on-tertiary-container": "#002f38", "inverse-primary": "#842bd2", "secondary": "#fbabff", "secondary-container": "#ae05c6", "error": "#ffb4ab", "on-error-container": "#ffdad6", "on-primary": "#490080", "secondary-fixed": "#ffd6fd", "background": "#141318", "surface-container-low": "#1c1b20", "on-surface-variant": "#cfc2d6", "on-tertiary-fixed-variant": "#004e5c", "primary-fixed-dim": "#ddb7ff", "inverse-surface": "#e6e1e8", "on-secondary-fixed-variant": "#7c008e", "primary": "#ddb7ff", "on-primary-container": "#400071", "surface-container-highest": "#36343a", "tertiary": "#4cd7f6", "on-surface": "#e6e1e8", "outline": "#988d9f", "primary-fixed": "#f0dbff", "on-primary-fixed-variant": "#6900b3", "tertiary-container": "#009eb9", "surface-container-lowest": "#0f0d13", "secondary-fixed-dim": "#fbabff", "surface-container": "#201f24", "surface-container-high": "#2b292f", "surface-bright": "#3a383e", "surface-dim": "#141318", "on-background": "#e6e1e8", "error-container": "#93000a" }, borderRadius: { "DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px" }, spacing: { "space-xl": "2rem", "space-xs": "0.5rem", "space-md": "1rem", "space-2xl": "3rem", "space-lg": "1.5rem", "gutter-desktop": "1.5rem", "margin": "1rem", "space-sm": "0.75rem", "space-2xs": "0.25rem", "margin-desktop": "2.5rem", "gutter": "1rem" }, fontFamily: { "label-lg": ["Inter"], "headline-lg-mobile": ["Outfit"], "headline-sm": ["Outfit"], "headline-lg": ["Outfit"], "body-md": ["Plus Jakarta Sans"], "label-sm": ["Inter"], "body-sm": ["Plus Jakarta Sans"], "display-lg-mobile": ["Outfit"], "body-lg": ["Plus Jakarta Sans"], "label-md": ["Inter"], "display-lg": ["Outfit"] }, fontSize: { "label-lg": ["0.875rem", { lineHeight: "1.25rem", letterSpacing: "0.02em", fontWeight: "600" }], "headline-lg-mobile": ["1.5rem", { lineHeight: "2rem", letterSpacing: "-0.015em", fontWeight: "600" }], "headline-sm": ["1.25rem", { lineHeight: "1.75rem", letterSpacing: "-0.01em", fontWeight: "600" }], "headline-lg": ["2rem", { lineHeight: "2.5rem", letterSpacing: "-0.02em", fontWeight: "600" }], "body-md": ["0.9375rem", { lineHeight: "1.5rem", letterSpacing: "0.005em", fontWeight: "400" }], "label-sm": ["0.6875rem", { lineHeight: "0.875rem", letterSpacing: "0.04em", fontWeight: "500" }], "body-sm": ["0.8125rem", { lineHeight: "1.25rem", letterSpacing: "0.01em", fontWeight: "400" }], "display-lg-mobile": ["2.25rem", { lineHeight: "2.75rem", letterSpacing: "-0.02em", fontWeight: "700" }], "body-lg": ["1.125rem", { lineHeight: "1.75rem", letterSpacing: "0em", fontWeight: "400" }], "label-md": ["0.75rem", { lineHeight: "1rem", letterSpacing: "0.03em", fontWeight: "600" }], "display-lg": ["3.5rem", { lineHeight: "4rem", letterSpacing: "-0.03em", fontWeight: "700" }] } } } };</script><style>@layer base { html, body { margin: 0; padding: 0; } .pb-safe { padding-bottom: env(safe-area-inset-bottom, 0px); } .pt-safe { padding-top: env(safe-area-inset-top, 0px); } main > :first-child { margin-top: 0 !important; } main > :last-child { margin-bottom: 0 !important; } } ::-webkit-scrollbar { display: none; }</style></head><body class="bg-surface font-body-md text-on-surface min-h-screen flex flex-col antialiased selection:bg-primary/30 selection:text-primary"><header class="fixed top-0 w-full z-50 bg-surface-container-lowest/80 backdrop-blur-xl shadow-[0_4px_24px_rgba(0,0,0,0.4)]"><div class="pt-safe"><div class="h-6 px-margin flex items-center justify-between text-on-surface-variant font-label-sm text-label-sm"><span class="font-semibold text-on-surface tracking-tight">9:41</span><div class="flex items-center gap-space-2xs"><span class="material-symbols-outlined text-sm">signal_cellular_alt</span><span class="material-symbols-outlined text-sm">wifi</span><span class="material-symbols-outlined text-sm rotate-90">battery_full</span></div></div></div><div class="h-16 px-margin flex items-center justify-between"><div class="flex items-center gap-space-xs"><button aria-label="Go back" class="w-11 h-11 -ml-space-2xs flex items-center justify-center rounded-full text-on-surface hover:text-primary transition-colors hover:bg-surface-container-high/50" onclick="history.back()"><span class="material-symbols-outlined text-2xl">arrow_back</span></button><img alt="RINGRAM Emblem" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrD6eyEMxIyz4fPD8mu5BMcSsgzQh9vpWTeNuSdA-AR8Dmex4nMqOWi-0Ax4cXmBWtBAhSFrgn1A-hZf2miW2xINxkkUELZFXIuvLdiJLLQku5QeHtj-KGdDnJ8Zz2ZtPpoPLeEuBjkFOsCDoQVf5DkOGrXhXILRppxMnONq-pw4vfvfegi5h-coreZSP83B6JPa8eiOb24E71Q_wXfrnM47fqx-HhTB4NPFfjtYUjA"/><h1 class="font-headline-sm text-headline-sm text-on-surface font-semibold tracking-tight truncate max-w-[190px]">Create Post</h1></div><div class="flex items-center gap-space-2xs"><button aria-label="More actions" class="w-11 h-11 flex items-center justify-center rounded-full text-on-surface hover:text-primary transition-colors hover:bg-surface-container-high/50"><span class="material-symbols-outlined text-2xl">more_vert</span></button><img alt="Profile" class="w-8 h-8 rounded-full object-cover ring-2 ring-primary/40 shadow-[0_0_10px_rgba(221,183,255,0.25)]" src="https://lh3.googleusercontent.com/aida-public/AB6AXuADCSOFbw_wHxgnamhs6Z5tF3AUrW_ydjStPM_OiPf077smJZ5br-C1Q-9DXzTk4SvnEZCLk_HNxmmq66xoz2vjGbA13r3ZnfOaM9KbybhX3qTBHKJ_V0UwPxlTtN2BQKgezxWX6iKQhHTb0yeSn0cxw82pen6QUjoW2lyAOZpbL9PdjyKozM_IjHRzN25svxmKFjvPFiXDeImmqJ_866LEcWI-SHSNRwyS-UJ6Iw"/></div></div></header><main class="flex-1 flex flex-col relative w-full pt-16 pb-safe bg-surface"><div class="flex flex-col w-full relative select-none overflow-hidden pb-12">
+<!-- Viewfinder Frame Container -->
+<div class="relative w-full aspect-[9/16] max-h-[72vh] rounded-3xl overflow-hidden bg-surface-container-lowest shadow-2xl flex flex-col justify-between p-space-md">
+<!-- Camera Viewport Visual Layer -->
+<div class="absolute inset-0 bg-cover bg-center -z-10 brightness-[0.82] contrast-[1.08] transition-all duration-500" data-alt="POV modern ultra high definition camera viewfinder shot of an aesthetic neon cyberpunk studio setting with deep obsidian shadows, vivid purple and violet ambient glow, subtle smoky volumetric lighting, volumetric rim light, and professional cinematography depth of field." id="viewfinder-bg" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuC-nQF0niP7iTfGxv-_HaDGdM3r10dzFun2j_NDBhKr6BtD_2CA3Kz_r1BZao7MI6KyugiUgcks5q5D82S7r9sNvc6m5Ib4PBeMJyB2WIbXLsHhmk5DFf3vK2dMrGjI1ubAt7g3nIvhTXV1bMnTHSbOm7NsbPgCwq8Gyvrr_XQnBjZUZbQOXPiwrPGMcUPvCchzVh4ah_oaD7feEdhILE8I3V9uZuiOJvyCMTueuA')">
+</div>
+<!-- Rule of Thirds Grid Overlay -->
+<div class="absolute inset-0 pointer-events-none opacity-25 grid grid-cols-3 grid-rows-3 z-0">
+<div class="border-r border-b border-primary/40"></div>
+<div class="border-r border-b border-primary/40"></div>
+<div class="border-b border-primary/40"></div>
+<div class="border-r border-b border-primary/40"></div>
+<div class="border-r border-b border-primary/40"></div>
+<div class="border-b border-primary/40"></div>
+<div class="border-r border-primary/40"></div>
+<div class="border-r border-primary/40"></div>
+<div></div>
+</div>
+<!-- Dynamic Neon Ring Focus Reticle in Viewfinder (Interactive Drag/Tap) -->
+<div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 pointer-events-none z-10 flex items-center justify-center transition-transform duration-300" id="focus-reticle">
+<div class="w-24 h-24 rounded-full border-2 border-primary/80 animate-ping absolute opacity-40"></div>
+<div class="w-20 h-20 rounded-full border-2 border-secondary shadow-[0_0_20px_rgba(221,183,255,0.7)] flex items-center justify-center relative">
+<div class="w-1.5 h-1.5 rounded-full bg-primary-fixed shadow-[0_0_8px_#ffffff]"></div>
+<!-- Ringram Micro Crosshair Ticks -->
+<span class="absolute -top-1 w-2 h-0.5 bg-primary"></span>
+<span class="absolute -bottom-1 w-2 h-0.5 bg-primary"></span>
+<span class="absolute -left-1 w-0.5 h-2 bg-primary"></span>
+<span class="absolute -right-1 w-0.5 h-2 bg-primary"></span>
+</div>
+</div>
+<!-- Top Floating Toolbar HUD -->
+<div class="relative z-20 flex items-center justify-between w-full">
+<!-- Quick Settings Smoked Pill -->
+<div class="flex items-center gap-space-xs bg-surface-container-lowest/70 backdrop-blur-xl px-space-sm py-1.5 rounded-full shadow-lg">
+<button aria-label="Toggle Flash" class="w-8 h-8 rounded-full flex items-center justify-center text-on-surface hover:text-primary transition-colors active:scale-95" id="flash-toggle">
+<span class="material-symbols-outlined text-lg">flash_on</span>
+</button>
+<button aria-label="Timer" class="w-8 h-8 rounded-full flex items-center justify-center text-on-surface-variant hover:text-primary transition-colors active:scale-95" id="timer-toggle">
+<span class="material-symbols-outlined text-lg">timer</span>
+</button>
+<div class="h-4 w-px bg-outline-variant/40"></div>
+<!-- Aspect Ratio Selector Pill -->
+<button class="px-2 py-0.5 rounded-full bg-primary/20 text-primary font-label-sm text-label-sm tracking-wide active:scale-95" id="ratio-btn">
+          9:16
+        </button>
+</div>
+<!-- Music / Audio Ring Selector Capsule -->
+<button class="flex items-center gap-space-2xs bg-surface-container-lowest/75 backdrop-blur-xl px-space-sm py-1.5 rounded-full shadow-[0_0_16px_rgba(221,183,255,0.2)] active:scale-95">
+<span class="material-symbols-outlined text-sm text-tertiary animate-spin" style="animation-duration: 4s;">music_note</span>
+<span class="font-label-sm text-label-sm text-on-surface truncate max-w-[90px]">Obsidian Dreams</span>
+</button>
+<!-- Dismiss / Minimize Viewfinder -->
+<button aria-label="Cancel" class="w-9 h-9 rounded-full bg-surface-container-lowest/70 backdrop-blur-xl flex items-center justify-center text-on-surface hover:text-error transition-colors active:scale-90">
+<span class="material-symbols-outlined text-xl">close</span>
+</button>
+</div>
+<!-- Right-Hand Creator Deck Interaction Rail -->
+<div class="relative z-20 self-end flex flex-col items-center gap-space-sm bg-surface-container-lowest/60 backdrop-blur-2xl p-space-2xs rounded-full shadow-[0_8px_32px_rgba(0,0,0,0.6)]">
+<!-- Dual Camera Toggle -->
+<button class="w-10 h-10 rounded-full flex flex-col items-center justify-center text-on-surface hover:text-primary transition-all active:scale-90 relative group" title="Dual Camera">
+<span class="material-symbols-outlined text-xl">flip_camera_ios</span>
+<span class="text-[9px] font-label-sm tracking-tight text-on-surface-variant group-hover:text-primary">Flip</span>
+</button>
+<!-- Speed Control -->
+<button class="w-10 h-10 rounded-full flex flex-col items-center justify-center text-on-surface hover:text-primary transition-all active:scale-90 group" id="speed-btn" title="Speed">
+<span class="font-headline-sm text-xs font-bold text-primary">1x</span>
+<span class="text-[9px] font-label-sm tracking-tight text-on-surface-variant group-hover:text-primary">Speed</span>
+</button>
+<!-- Effects / Aura Presets -->
+<button class="w-10 h-10 rounded-full flex flex-col items-center justify-center text-secondary hover:text-primary transition-all active:scale-90 relative group" title="Aura Effects">
+<span class="material-symbols-outlined text-xl" style="font-variation-settings: 'FILL' 1;">auto_awesome</span>
+<span class="text-[9px] font-label-sm tracking-tight text-on-surface-variant group-hover:text-primary">Aura</span>
+<span class="absolute top-1 right-1 w-2 h-2 rounded-full bg-secondary shadow-[0_0_6px_#fbabff]"></span>
+</button>
+<!-- Ring Filter Presets -->
+<button class="w-10 h-10 rounded-full flex flex-col items-center justify-center text-on-surface hover:text-primary transition-all active:scale-90 group" title="Color Prism">
+<span class="material-symbols-outlined text-xl">filter_vintage</span>
+<span class="text-[9px] font-label-sm tracking-tight text-on-surface-variant group-hover:text-primary">Prism</span>
+</button>
+<!-- Green Screen / Backdrop -->
+<button class="w-10 h-10 rounded-full flex flex-col items-center justify-center text-on-surface hover:text-primary transition-all active:scale-90 group" title="Backdrop">
+<span class="material-symbols-outlined text-xl">wallpaper</span>
+<span class="text-[9px] font-label-sm tracking-tight text-on-surface-variant group-hover:text-primary">Scene</span>
+</button>
+</div>
+<!-- Viewfinder Bottom Scrim & Mini Telemetry -->
+<div class="relative z-20 flex items-end justify-between w-full">
+<!-- Live Audio Ring Meter Indicator -->
+<div class="flex items-center gap-1 bg-surface-container-lowest/80 backdrop-blur-md px-3 py-1.5 rounded-full">
+<div class="w-1 h-3 rounded-full bg-tertiary animate-pulse"></div>
+<div class="w-1 h-5 rounded-full bg-primary animate-pulse" style="animation-delay: 150ms;"></div>
+<div class="w-1 h-2 rounded-full bg-secondary animate-pulse" style="animation-delay: 300ms;"></div>
+<div class="w-1 h-4 rounded-full bg-primary-fixed animate-pulse" style="animation-delay: 75ms;"></div>
+<span class="font-label-sm text-label-sm text-primary-fixed ml-1">48kHz</span>
+</div>
+<!-- Live Broadcast Badge Indicator -->
+<div class="flex items-center gap-1.5 bg-surface-container-lowest/80 backdrop-blur-md px-3 py-1.5 rounded-full">
+<span class="w-2 h-2 rounded-full bg-error animate-ping"></span>
+<span class="font-label-sm text-label-sm text-on-surface uppercase tracking-wider">Ready</span>
+</div>
+</div>
+</div>
+<!-- Studio Quick Filters Carousel Tray -->
+<div class="w-full mt-space-sm px-space-md">
+<div class="flex items-center justify-between mb-space-xs">
+<span class="font-label-sm text-label-sm text-on-surface-variant tracking-wider uppercase font-semibold">Ring Tone Filters</span>
+<span class="font-label-sm text-label-sm text-primary flex items-center gap-0.5">
+        Active: <span class="font-semibold text-secondary" id="current-filter-name">Cyber Neon</span>
+</span>
+</div>
+<!-- Filter Presets Scroller -->
+<div class="flex items-center gap-space-sm overflow-x-auto pb-2 pt-1 no-scrollbar">
+<!-- Filter 1: Cyber Neon (Active) -->
+<button class="filter-pill flex-shrink-0 flex items-center gap-space-xs px-3 py-1.5 rounded-full bg-surface-container-high shadow-[0_0_14px_rgba(221,183,255,0.35)] transition-all scale-105" data-filter="cyber-neon" data-name="Cyber Neon">
+<span class="w-3.5 h-3.5 rounded-full bg-gradient-to-tr from-primary to-secondary shadow-[0_0_8px_#b76dff]"></span>
+<span class="font-label-sm text-label-sm text-on-surface font-semibold">Cyber Neon</span>
+</button>
+<!-- Filter 2: Violet Dusk -->
+<button class="filter-pill flex-shrink-0 flex items-center gap-space-xs px-3 py-1.5 rounded-full bg-surface-container-low hover:bg-surface-container-high transition-all" data-filter="violet-dusk" data-name="Violet Dusk">
+<span class="w-3.5 h-3.5 rounded-full bg-gradient-to-tr from-on-secondary to-primary-container"></span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Violet Dusk</span>
+</button>
+<!-- Filter 3: Obsidian Noir -->
+<button class="filter-pill flex-shrink-0 flex items-center gap-space-xs px-3 py-1.5 rounded-full bg-surface-container-low hover:bg-surface-container-high transition-all" data-filter="obsidian" data-name="Obsidian Noir">
+<span class="w-3.5 h-3.5 rounded-full bg-surface-dim shadow-inner"></span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Obsidian Noir</span>
+</button>
+<!-- Filter 4: Chroma Prism -->
+<button class="filter-pill flex-shrink-0 flex items-center gap-space-xs px-3 py-1.5 rounded-full bg-surface-container-low hover:bg-surface-container-high transition-all" data-filter="chroma" data-name="Chroma Prism">
+<span class="w-3.5 h-3.5 rounded-full bg-gradient-to-tr from-tertiary to-secondary"></span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Chroma</span>
+</button>
+<!-- Filter 5: Ethereal Glow -->
+<button class="filter-pill flex-shrink-0 flex items-center gap-space-xs px-3 py-1.5 rounded-full bg-surface-container-low hover:bg-surface-container-high transition-all" data-filter="ethereal" data-name="Ethereal Aura">
+<span class="w-3.5 h-3.5 rounded-full bg-surface-bright"></span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Ethereal</span>
+</button>
+</div>
+</div>
+<!-- Studio Bottom Primary Control Console Deck -->
+<div class="w-full px-space-md mt-space-sm flex flex-col items-center gap-space-md">
+<!-- Shutter & Quick Media Controls Row -->
+<div class="w-full flex items-center justify-between px-space-lg relative">
+<!-- Left: Recent Gallery Thumbnail / Upload Shortcut -->
+<div class="relative group">
+<button aria-label="Open Camera Roll" class="w-14 h-14 rounded-2xl overflow-hidden p-0.5 bg-gradient-to-tr from-primary via-secondary to-tertiary shadow-[0_4px_16px_rgba(0,0,0,0.5)] active:scale-95 transition-all block" id="gallery-btn">
+<img class="w-full h-full object-cover rounded-[14px]" data-alt="Small square preview of recent neon night fashion portrait captured with deep shadows and vibrant purple edge lights for social feed" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBnD_GOsQtC5h3DsqVQkHSCNOTNaKTddCCuFtXB9BSzc4GyGRY1JbCuXlB7aJ-yauAJ2sx3yhTiwkwX-YPaQv9Nwv3MnOoSHTcmqu0d0_A-Fax__ikZSuAFPc3r1DeqQG78CAAoJnLavABh_fK-7hyzrWhm-Q_ifqyMpgYLH8RNZyv1-QebsQQZ1DKz2jNWvs_VlBiXPG851ATv4cjb4WtBRUJCy0Wm0qjRmm5YGA"/>
+</button>
+<!-- Unread / Recent Badge -->
+<span class="absolute -top-1 -right-1 w-4 h-4 bg-tertiary text-on-tertiary-fixed font-label-sm text-[10px] rounded-full flex items-center justify-center font-bold">8</span>
+</div>
+<!-- Center: Prominent Pulsing Luminescent Shutter Ring (The Hero Shutter) -->
+<div class="relative flex items-center justify-center">
+<!-- Outermost Neon Purple Ambient Wave Ring -->
+<div class="absolute w-28 h-28 rounded-full bg-primary/20 blur-md animate-pulse"></div>
+<!-- Concentric Ring 1 -->
+<div class="w-24 h-24 rounded-full p-1 bg-gradient-to-tr from-primary via-secondary-container to-secondary flex items-center justify-center shadow-[0_0_32px_rgba(183,109,255,0.6)]">
+<!-- Concentric Gap Ring -->
+<div class="w-full h-full rounded-full bg-surface-container-lowest flex items-center justify-center p-1.5">
+<!-- Shutter Core Interactive Trigger -->
+<button aria-label="Capture Post or Story" class="w-full h-full rounded-full bg-gradient-to-br from-primary-fixed to-primary text-on-primary-fixed flex items-center justify-center shadow-[inset_0_0_10px_rgba(255,255,255,0.7)] active:scale-90 transition-transform duration-150" id="shutter-trigger">
+<!-- Inner Emblem Ring glyph -->
+<span class="w-7 h-7 rounded-full bg-surface-container-lowest/30 flex items-center justify-center">
+<span class="w-3.5 h-3.5 rounded-full bg-on-primary shadow-sm"></span>
+</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Right: Flip Perspective or Preset Ring Stash -->
+<div class="relative">
+<button aria-label="Switch Camera Facing" class="w-14 h-14 rounded-2xl bg-surface-container-high/80 backdrop-blur-xl flex flex-col items-center justify-center text-on-surface hover:text-primary shadow-lg active:scale-95 transition-all" id="switch-camera-mode">
+<span class="material-symbols-outlined text-2xl text-primary">cached</span>
+<span class="font-label-sm text-[10px] text-on-surface-variant font-medium mt-0.5">Flip</span>
+</button>
+</div>
+</div>
+<!-- Mode Switcher Carousel: RING STORY, POST, REEL, LIVE -->
+<div class="w-full overflow-x-auto no-scrollbar flex items-center justify-center gap-space-lg py-1">
+<button class="mode-item font-label-lg text-label-lg text-on-surface-variant tracking-wider uppercase opacity-60 hover:opacity-100 transition-all flex flex-col items-center">
+<span>POST</span>
+<span class="w-1 h-1 rounded-full bg-transparent mt-1"></span>
+</button>
+<button class="mode-item font-label-lg text-label-lg text-primary tracking-wider uppercase font-bold transition-all flex flex-col items-center">
+<span class="drop-shadow-[0_0_8px_rgba(221,183,255,0.8)]">RING STORY</span>
+<span class="w-1.5 h-1.5 rounded-full bg-primary mt-1 shadow-[0_0_6px_#ddb7ff]"></span>
+</button>
+<button class="mode-item font-label-lg text-label-lg text-on-surface-variant tracking-wider uppercase opacity-60 hover:opacity-100 transition-all flex flex-col items-center">
+<span>REEL</span>
+<span class="w-1 h-1 rounded-full bg-transparent mt-1"></span>
+</button>
+<button class="mode-item font-label-lg text-label-lg text-on-surface-variant tracking-wider uppercase opacity-60 hover:opacity-100 transition-all flex flex-col items-center">
+<span>LIVE</span>
+<span class="w-1 h-1 rounded-full bg-transparent mt-1"></span>
+</button>
+</div>
+<!-- Android Gesture Bar Spacing Guard -->
+<div class="w-12 h-1 rounded-full bg-on-surface/20 mt-1 mb-2"></div>
+</div>
+</div>
+<script>
+  (function () {
+    // Mode Switcher Interaction
+    const modeButtons = document.querySelectorAll('.mode-item');
+    modeButtons.forEach(btn => {
+      btn.addEventListener('click', () => {
+        modeButtons.forEach(b => {
+          b.classList.remove('text-primary', 'font-bold');
+          b.classList.add('text-on-surface-variant', 'opacity-60');
+          const dot = b.querySelector('span:last-child');
+          if (dot) {
+            dot.className = 'w-1 h-1 rounded-full bg-transparent mt-1';
+          }
+        });
+        btn.classList.add('text-primary', 'font-bold');
+        btn.classList.remove('text-on-surface-variant', 'opacity-60');
+        const activeDot = btn.querySelector('span:last-child');
+        if (activeDot) {
+          activeDot.className = 'w-1.5 h-1.5 rounded-full bg-primary mt-1 shadow-[0_0_6px_#ddb7ff]';
+        }
+      });
+    });
+
+    // Filter Badges Selection
+    const filterPills = document.querySelectorAll('.filter-pill');
+    const filterNameLabel = document.getElementById('current-filter-name');
+    const viewfinder = document.getElementById('viewfinder-bg');
+
+    const filterStyles = {
+      'cyber-neon': 'brightness-[0.85] contrast-[1.12] hue-rotate-[10deg]',
+      'violet-dusk': 'brightness-[0.78] contrast-[1.25] saturate-[1.4] hue-rotate-[-20deg]',
+      'obsidian': 'brightness-[0.7] contrast-[1.4] grayscale-[0.85]',
+      'chroma': 'brightness-[0.9] contrast-[1.3] saturate-[1.8] hue-rotate-[90deg]',
+      'ethereal': 'brightness-[1.1] contrast-[0.95] saturate-[1.2] blur-[0.2px]'
+    };
+
+    filterPills.forEach(pill => {
+      pill.addEventListener('click', () => {
+        filterPills.forEach(p => {
+          p.classList.remove('bg-surface-container-high', 'shadow-[0_0_14px_rgba(221,183,255,0.35)]', 'scale-105');
+          p.classList.add('bg-surface-container-low');
+          const text = p.querySelector('span:last-child');
+          if (text) {
+            text.classList.remove('text-on-surface', 'font-semibold');
+            text.classList.add('text-on-surface-variant');
+          }
+        });
+
+        pill.classList.add('bg-surface-container-high', 'shadow-[0_0_14px_rgba(221,183,255,0.35)]', 'scale-105');
+        pill.classList.remove('bg-surface-container-low');
+        const activeText = pill.querySelector('span:last-child');
+        if (activeText) {
+          activeText.classList.add('text-on-surface', 'font-semibold');
+          activeText.classList.remove('text-on-surface-variant');
+        }
+
+        const filterKey = pill.getAttribute('data-filter');
+        const filterTitle = pill.getAttribute('data-name');
+        if (filterNameLabel) filterNameLabel.textContent = filterTitle;
+
+        if (viewfinder && filterStyles[filterKey]) {
+          viewfinder.className = `absolute inset-0 bg-cover bg-center -z-10 transition-all duration-500 ${filterStyles[filterKey]}`;
+        }
+      });
+    });
+
+    // Shutter Trigger Haptic Micro-Interaction Simulation
+    const shutter = document.getElementById('shutter-trigger');
+    if (shutter) {
+      shutter.addEventListener('pointerdown', () => {
+        shutter.classList.add('scale-75');
+      });
+      shutter.addEventListener('pointerup', () => {
+        shutter.classList.remove('scale-75');
+        // Flash simulation
+        const flashOverlay = document.createElement('div');
+        flashOverlay.className = 'absolute inset-0 bg-primary-fixed z-50 pointer-events-none transition-opacity duration-300 opacity-80';
+        document.querySelector('.aspect-\\[9\\/16\\]').appendChild(flashOverlay);
+        setTimeout(() => {
+          flashOverlay.classList.add('opacity-0');
+          setTimeout(() => flashOverlay.remove(), 300);
+        }, 80);
+      });
+    }
+
+    // Interactive Tap to Focus Reticle Positioning
+    const cameraFrame = document.querySelector('.aspect-\\[9\\/16\\]');
+    const reticle = document.getElementById('focus-reticle');
+    if (cameraFrame && reticle) {
+      cameraFrame.addEventListener('click', (e) => {
+        const rect = cameraFrame.getBoundingClientRect();
+        const x = e.clientX - rect.left;
+        const y = e.clientY - rect.top;
+
+        // Ensure reticle stays inside
+        reticle.style.left = `${x}px`;
+        reticle.style.top = `${y}px`;
+        reticle.classList.remove('scale-100');
+        reticle.classList.add('scale-125');
+        setTimeout(() => {
+          reticle.classList.remove('scale-125');
+          reticle.classList.add('scale-100');
+        }, 200);
+      });
+    }
+
+    // Speed Cycle button
+    const speedBtn = document.getElementById('speed-btn');
+    const speeds = ['0.5x', '1x', '2x', '3x'];
+    let currentSpeedIdx = 1;
+    if (speedBtn) {
+      speedBtn.addEventListener('click', () => {
+        currentSpeedIdx = (currentSpeedIdx + 1) % speeds.length;
+        speedBtn.querySelector('span:first-child').textContent = speeds[currentSpeedIdx];
+      });
+    }
+
+    // Ratio Toggle
+    const ratioBtn = document.getElementById('ratio-btn');
+    const ratios = ['9:16', '1:1', '4:5'];
+    let currentRatioIdx = 0;
+    if (ratioBtn) {
+      ratioBtn.addEventListener('click', () => {
+        currentRatioIdx = (currentRatioIdx + 1) % ratios.length;
+        ratioBtn.textContent = ratios[currentRatioIdx];
+      });
+    }
+  })();
+</script></main><footer class="fixed bottom-0 w-full z-40 pb-safe pointer-events-none"><div class="w-full flex justify-center pb-space-xs"><div class="w-9 h-1 rounded-full bg-on-surface/20"></div></div></footer></body></html>
+
+<!-- Creator Profile Hub -->
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_tab" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700&amp;family=Outfit:wght@600;700&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { colors: { "primary-container": "#b76dff", "surface-variant": "#36343a", "on-error": "#690005", "on-tertiary-fixed": "#001f26", "on-secondary-container": "#ffd8fd", "on-tertiary": "#003640", "on-secondary": "#580065", "surface": "#141318", "on-secondary-fixed": "#36003e", "tertiary-fixed-dim": "#4cd7f6", "outline-variant": "#4d4354", "surface-tint": "#ddb7ff", "inverse-on-surface": "#312f35", "tertiary-fixed": "#acedff", "on-primary-fixed": "#2c0051", "on-tertiary-container": "#002f38", "inverse-primary": "#842bd2", "secondary": "#fbabff", "secondary-container": "#ae05c6", "error": "#ffb4ab", "on-error-container": "#ffdad6", "on-primary": "#490080", "secondary-fixed": "#ffd6fd", "background": "#141318", "surface-container-low": "#1c1b20", "on-surface-variant": "#cfc2d6", "on-tertiary-fixed-variant": "#004e5c", "primary-fixed-dim": "#ddb7ff", "inverse-surface": "#e6e1e8", "on-secondary-fixed-variant": "#7c008e", "primary": "#ddb7ff", "on-primary-container": "#400071", "surface-container-highest": "#36343a", "tertiary": "#4cd7f6", "on-surface": "#e6e1e8", "outline": "#988d9f", "primary-fixed": "#f0dbff", "on-primary-fixed-variant": "#6900b3", "tertiary-container": "#009eb9", "surface-container-lowest": "#0f0d13", "secondary-fixed-dim": "#fbabff", "surface-container": "#201f24", "surface-container-high": "#2b292f", "surface-bright": "#3a383e", "surface-dim": "#141318", "on-background": "#e6e1e8", "error-container": "#93000a" }, borderRadius: { "DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px" }, spacing: { "space-xl": "2rem", "space-xs": "0.5rem", "space-md": "1rem", "space-2xl": "3rem", "space-lg": "1.5rem", "gutter-desktop": "1.5rem", "margin": "1rem", "space-sm": "0.75rem", "space-2xs": "0.25rem", "margin-desktop": "2.5rem", "gutter": "1rem" }, fontFamily: { "label-lg": ["Inter"], "headline-lg-mobile": ["Outfit"], "headline-sm": ["Outfit"], "headline-lg": ["Outfit"], "body-md": ["Plus Jakarta Sans"], "label-sm": ["Inter"], "body-sm": ["Plus Jakarta Sans"], "display-lg-mobile": ["Outfit"], "body-lg": ["Plus Jakarta Sans"], "label-md": ["Inter"], "display-lg": ["Outfit"] }, fontSize: { "label-lg": ["0.875rem", { lineHeight: "1.25rem", letterSpacing: "0.02em", fontWeight: "600" }], "headline-lg-mobile": ["1.5rem", { lineHeight: "2rem", letterSpacing: "-0.015em", fontWeight: "600" }], "headline-sm": ["1.25rem", { lineHeight: "1.75rem", letterSpacing: "-0.01em", fontWeight: "600" }], "headline-lg": ["2rem", { lineHeight: "2.5rem", letterSpacing: "-0.02em", fontWeight: "600" }], "body-md": ["0.9375rem", { lineHeight: "1.5rem", letterSpacing: "0.005em", fontWeight: "400" }], "label-sm": ["0.6875rem", { lineHeight: "0.875rem", letterSpacing: "0.04em", fontWeight: "500" }], "body-sm": ["0.8125rem", { lineHeight: "1.25rem", letterSpacing: "0.01em", fontWeight: "400" }], "display-lg-mobile": ["2.25rem", { lineHeight: "2.75rem", letterSpacing: "-0.02em", fontWeight: "700" }], "body-lg": ["1.125rem", { lineHeight: "1.75rem", letterSpacing: "0em", fontWeight: "400" }], "label-md": ["0.75rem", { lineHeight: "1rem", letterSpacing: "0.03em", fontWeight: "600" }], "display-lg": ["3.5rem", { lineHeight: "4rem", letterSpacing: "-0.03em", fontWeight: "700" }] } } } };</script><style>@layer base { html, body { margin: 0; padding: 0; } .pb-safe { padding-bottom: env(safe-area-inset-bottom, 0px); } .pt-safe { padding-top: env(safe-area-inset-top, 0px); } main > :first-child { margin-top: 0 !important; } main > :last-child { margin-bottom: 0 !important; } } ::-webkit-scrollbar { display: none; }</style></head><body class="bg-surface font-body-md text-on-surface min-h-screen flex flex-col antialiased selection:bg-primary/30 selection:text-primary"><header class="fixed top-0 w-full z-50 bg-surface-container-lowest/80 backdrop-blur-xl shadow-[0_4px_24px_rgba(0,0,0,0.4)]"><div class="pt-safe"><div class="h-6 px-margin flex items-center justify-between text-on-surface-variant font-label-sm text-label-sm"><span class="font-semibold text-on-surface tracking-tight">9:41</span><div class="flex items-center gap-space-2xs"><span class="material-symbols-outlined text-sm">signal_cellular_alt</span><span class="material-symbols-outlined text-sm">wifi</span><span class="material-symbols-outlined text-sm rotate-90">battery_full</span></div></div></div><div class="h-16 px-margin flex items-center justify-between"><div class="flex items-center gap-space-xs"><img alt="RINGRAM Emblem" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrD6eyEMxIyz4fPD8mu5BMcSsgzQh9vpWTeNuSdA-AR8Dmex4nMqOWi-0Ax4cXmBWtBAhSFrgn1A-hZf2miW2xINxkkUELZFXIuvLdiJLLQku5QeHtj-KGdDnJ8Zz2ZtPpoPLeEuBjkFOsCDoQVf5DkOGrXhXILRppxMnONq-pw4vfvfegi5h-coreZSP83B6JPa8eiOb24E71Q_wXfrnM47fqx-HhTB4NPFfjtYUjA"/><div class="flex flex-col"><span class="font-headline-lg-mobile text-headline-lg-mobile tracking-wider uppercase font-bold text-transparent bg-clip-text bg-gradient-to-r from-primary via-secondary to-primary-container leading-none">RINGRAM</span><span class="font-label-sm text-label-sm text-primary/80 tracking-widest uppercase hidden">Profile Hub</span></div></div><div class="flex items-center gap-space-2xs"><button aria-label="Notifications" class="relative w-11 h-11 flex items-center justify-center rounded-full text-on-surface hover:text-primary transition-colors hover:bg-surface-container-high/50"><span class="material-symbols-outlined text-2xl">notifications</span><span class="absolute top-2.5 right-2.5 w-2 h-2 rounded-full bg-primary ring-2 ring-surface-container-lowest shadow-[0_0_8px_#ddb7ff]"></span></button><button aria-label="Messages" class="relative w-11 h-11 flex items-center justify-center rounded-full text-on-surface hover:text-primary transition-colors hover:bg-surface-container-high/50"><span class="material-symbols-outlined text-2xl">send</span></button><div class="pl-space-2xs"><img alt="Profile" class="w-8 h-8 rounded-full object-cover ring-2 ring-primary/40 shadow-[0_0_10px_rgba(221,183,255,0.25)]" src="https://lh3.googleusercontent.com/aida-public/AB6AXuADCSOFbw_wHxgnamhs6Z5tF3AUrW_ydjStPM_OiPf077smJZ5br-C1Q-9DXzTk4SvnEZCLk_HNxmmq66xoz2vjGbA13r3ZnfOaM9KbybhX3qTBHKJ_V0UwPxlTtN2BQKgezxWX6iKQhHTb0yeSn0cxw82pen6QUjoW2lyAOZpbL9PdjyKozM_IjHRzN25svxmKFjvPFiXDeImmqJ_866LEcWI-SHSNRwyS-UJ6Iw"/></div></div></div></header><main class="flex-1 flex flex-col relative w-full pt-16 pb-28 bg-surface"><div class="flex flex-col w-full text-on-surface">
+<!-- Dynamic Ambient Glow Backdrop -->
+<div class="relative w-full overflow-hidden px-margin pb-space-md">
+<div class="absolute -top-16 left-1/2 -translate-x-1/2 w-72 h-72 bg-gradient-to-br from-primary/20 via-secondary-container/25 to-transparent rounded-full blur-3xl pointer-events-none -z-10"></div>
+<!-- Creator Header Core -->
+<div class="flex flex-col items-center text-center pt-space-xs">
+<!-- Concentric Glowing Ring Avatar ("Ring Master" Status) -->
+<div class="relative flex items-center justify-center p-space-xs mb-space-sm group cursor-pointer">
+<!-- Outer Kinetic Radiant Ring -->
+<div class="absolute inset-0 rounded-full bg-gradient-to-tr from-tertiary via-primary-container to-secondary animate-pulse opacity-90 blur-[2px] shadow-[0_0_24px_rgba(183,109,255,0.45)]"></div>
+<!-- Inner Offset Ring -->
+<div class="absolute inset-[3px] rounded-full bg-surface-container-lowest"></div>
+<div class="absolute inset-[5px] rounded-full bg-gradient-to-br from-secondary via-primary to-inverse-primary p-[2px]">
+<div class="w-full h-full rounded-full bg-surface-container-lowest"></div>
+</div>
+<!-- Status Glow Ping Badge -->
+<div class="relative w-24 h-24 rounded-full p-[3px] bg-gradient-to-tr from-primary via-secondary to-tertiary-fixed-dim">
+<img class="w-full h-full object-cover rounded-full bg-surface-container-high" data-alt="High-fashion cinematic portrait of a female digital artist Maya Vance with subtle violet rim lighting, obsidian dark background, glossy aesthetic, ultra-sharp detail" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBNZj-5cqw1Ec8mU8L2Tv858i6vDxlw3QbBUfensePKKAfXghNOOngMITn3DwunordOQu2E9OuGPQ2AbVSu8GUAa16YkpszQmhhOYBV_2vgb-erhmETmYwehmkBJoDQExfdHAyikqfl0tslBY6-iHFGqGRJa6W9AiwGrL3LI4NRmfAE3J-gR0bSe0yeYM87Q4JvU3TEfXZ72qcFz3YHrdCRFKP86o5qoX8l8hgN0g"/>
+<span class="absolute bottom-0 right-1 w-6 h-6 rounded-full bg-surface-container-lowest flex items-center justify-center shadow-lg">
+<span class="w-4 h-4 rounded-full bg-gradient-to-br from-primary to-secondary flex items-center justify-center text-[10px] text-on-primary font-bold shadow-[0_0_8px_#ddb7ff]">R</span>
+</span>
+</div>
+</div>
+<!-- Creator Identity & Verified Badge -->
+<div class="flex items-center gap-space-2xs">
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile font-bold tracking-tight text-on-surface">Maya Vance</h2>
+<!-- Custom Purple Hexagon Verified Emblem -->
+<span class="inline-flex items-center justify-center text-primary drop-shadow-[0_0_8px_rgba(221,183,255,0.7)]" title="Verified Ring Master">
+<svg class="w-5 h-5 fill-current" viewbox="0 0 24 24">
+<path d="M12 2l2.4 2.2 3.2-.5 1.5 2.9 3.2 1-.2 3.3 2.1 2.6-2.1 2.6.2 3.3-3.2 1-1.5 2.9-3.2-.5L12 22l-2.4-2.2-3.2.5-1.5-2.9-3.2-1 .2-3.3-2.1-2.6 2.1-2.6-.2-3.3 3.2-1 1.5-2.9 3.2.5L12 2zm-1.5 13.5l6-6-1.4-1.4-4.6 4.6-2.1-2.1-1.4 1.4 3.5 3.5z"></path>
+</svg>
+</span>
+</div>
+<p class="font-label-md text-label-md text-primary tracking-wide">@mayavance <span class="text-on-surface-variant font-normal">• Digital Artist &amp; Director</span></p>
+<!-- Bio / Statement Section -->
+<div class="mt-space-sm max-w-xs mx-auto">
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+          Exploring neon shadows &amp; cinematic visuals 🔮 | Founder of <span class="text-secondary font-medium">@chroma_labs</span> | New reel out now 👇
+        </p>
+</div>
+<!-- Metrics Row (Recessed Obsidian Glass Pills) -->
+<div class="grid grid-cols-3 gap-space-xs w-full max-w-sm mt-space-md">
+<div class="flex flex-col items-center py-space-xs px-space-2xs rounded-lg bg-surface-container-low/70 backdrop-blur-md shadow-sm">
+<span class="font-headline-sm text-headline-sm font-bold text-on-surface tracking-tight">128</span>
+<span class="font-label-sm text-label-sm text-outline tracking-wider uppercase">Posts</span>
+</div>
+<div class="flex flex-col items-center py-space-xs px-space-2xs rounded-lg bg-surface-container-low/70 backdrop-blur-md shadow-[0_0_16px_rgba(183,109,255,0.12)]">
+<div class="flex items-center gap-0.5">
+<span class="font-headline-sm text-headline-sm font-bold text-primary tracking-tight">482K</span>
+<span class="material-symbols-outlined text-[14px] text-primary" style="font-variation-settings: 'FILL' 1;">bolt</span>
+</div>
+<span class="font-label-sm text-label-sm text-primary/80 tracking-wider uppercase font-semibold">Ringers</span>
+</div>
+<div class="flex flex-col items-center py-space-xs px-space-2xs rounded-lg bg-surface-container-low/70 backdrop-blur-md shadow-sm">
+<span class="font-headline-sm text-headline-sm font-bold text-on-surface tracking-tight">512</span>
+<span class="font-label-sm text-label-sm text-outline tracking-wider uppercase">Following</span>
+</div>
+</div>
+<!-- Quick Actions Bar -->
+<div class="flex items-center gap-space-xs w-full max-w-sm mt-space-md">
+<!-- Edit Profile Glass Button -->
+<button class="flex-1 h-11 px-space-md rounded-full bg-surface-container-high/80 text-on-surface font-label-lg text-label-lg flex items-center justify-center gap-space-2xs hover:bg-surface-bright active:scale-95 transition-all shadow-sm">
+<span class="material-symbols-outlined text-lg text-on-surface-variant">tune</span>
+<span>Edit Profile</span>
+</button>
+<!-- Ring Insights CTA Button with Radiant Glow -->
+<button class="flex-1 h-11 px-space-md rounded-full bg-gradient-to-r from-inverse-primary via-primary-container to-secondary text-on-primary-container font-label-lg text-label-lg flex items-center justify-center gap-space-2xs shadow-[0_4px_18px_rgba(183,109,255,0.4)] active:scale-95 transition-all">
+<span class="material-symbols-outlined text-lg" style="font-variation-settings: 'FILL' 1;">insights</span>
+<span class="font-semibold text-surface-container-lowest">Insights</span>
+</button>
+<!-- Share Pill Icon Button -->
+<button aria-label="Share Maya's Profile" class="w-11 h-11 rounded-full bg-surface-container-high/80 text-on-surface flex items-center justify-center hover:bg-surface-bright active:scale-90 transition-all shadow-sm">
+<span class="material-symbols-outlined text-xl">share</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Story Highlights Carousel -->
+<div class="w-full pl-margin py-space-xs overflow-x-auto no-scrollbar flex items-center gap-space-md">
+<!-- Highlight 1: Reels -->
+<button class="flex flex-col items-center gap-space-2xs shrink-0 group focus:outline-none">
+<div class="w-16 h-16 rounded-full p-[2px] bg-gradient-to-tr from-primary via-secondary to-tertiary shadow-[0_0_12px_rgba(221,183,255,0.35)] group-hover:scale-105 transition-transform">
+<div class="w-full h-full rounded-full p-[2px] bg-surface">
+<div class="w-full h-full rounded-full bg-surface-container-high overflow-hidden flex items-center justify-center relative">
+<img class="w-full h-full object-cover" data-alt="High contrast neon cyberpunk street at twilight with glowing purple signs and moody atmospheric fog, vertical photography" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCCCFlq0pK_53ujLyqXbiemoOha-86wBqo9MHrRHyVXxVf0bLiXCubTKm_pU37pmTdYqdRCdjR1pPVkl5Otvw0n-zCIoG2KqRZtjz3dK6_4-GSvzmToRJh265J8bgxGK45zCqqFAbhvXJtWkKwQp-MXthy_MgyK8pSR-0DMazq-igwOVbD3ttn7G__DSJAX-lJDae12D064xDTQlkdgxrKJpyNz0ctEitFZyZLqSw"/>
+<span class="absolute inset-0 bg-surface-container-lowest/30 flex items-center justify-center">
+<span class="material-symbols-outlined text-primary text-xl">play_arrow</span>
+</span>
+</div>
+</div>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant group-hover:text-primary transition-colors">Reels</span>
+</button>
+<!-- Highlight 2: Visuals -->
+<button class="flex flex-col items-center gap-space-2xs shrink-0 group focus:outline-none">
+<div class="w-16 h-16 rounded-full p-[2px] bg-gradient-to-tr from-primary via-secondary to-tertiary shadow-[0_0_12px_rgba(221,183,255,0.35)] group-hover:scale-105 transition-transform">
+<div class="w-full h-full rounded-full p-[2px] bg-surface">
+<div class="w-full h-full rounded-full bg-surface-container-high overflow-hidden flex items-center justify-center relative">
+<img class="w-full h-full object-cover" data-alt="Abstract 3D iridescent fluid orb floating in obsidian space with deep purple refractions, art exhibit visual" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDJrCwvm8h1TKRV1OTME0J-VzQ4uOwlWguohH0N-CQ9xw9OiTO3iXC299PfJwfF4PXB5C2nwtFoUm1-ySXJ2uKjcHDrE0xHwobeCniAW5ycYTqp2LGIY-z8Ab6U21cysj2Q2luGGS3e19CBlfxgcpQnExDIFzU2Z9j5qEdcXHA7bwVSsPbXfpJhoOuZxJ-Xy4bbtcG2PY_TrezsqW9uiBegLa9ZXLWV7X2xJi2hug"/>
+</div>
+</div>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant group-hover:text-primary transition-colors">Visuals</span>
+</button>
+<!-- Highlight 3: Studio -->
+<button class="flex flex-col items-center gap-space-2xs shrink-0 group focus:outline-none">
+<div class="w-16 h-16 rounded-full p-[2px] bg-gradient-to-tr from-primary via-secondary to-tertiary shadow-[0_0_12px_rgba(221,183,255,0.35)] group-hover:scale-105 transition-transform">
+<div class="w-full h-full rounded-full p-[2px] bg-surface">
+<div class="w-full h-full rounded-full bg-surface-container-high overflow-hidden flex items-center justify-center relative">
+<img class="w-full h-full object-cover" data-alt="Modern dark creative studio with RGB purple and cyan tube lamps, sound consoles and computer editing monitors in dim light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBaAVCeSaQss1vaXobCLgKegFH0VdlshO094N6oVIyIYKU-WjS1rS0QTswTnJCTEHXn4k5Treh5HqZmVNEpqbrueWCE6x5rUph-BiTf6ybmdYNsZoI9qz_uDKvAw1FWSYXTzT2RESntrbGTJ3ff9YtoH492sKbHvV-Q6l3aXBpudeZ0GvPeQnjY0bekCo1fayek2afHbN2BOq-jTXr3iPp7gCxnJAZb6sk-UGQCIQ"/>
+</div>
+</div>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant group-hover:text-primary transition-colors">Studio</span>
+</button>
+<!-- Highlight 4: Gear -->
+<button class="flex flex-col items-center gap-space-2xs shrink-0 group focus:outline-none">
+<div class="w-16 h-16 rounded-full p-[2px] bg-gradient-to-tr from-primary via-secondary to-tertiary shadow-[0_0_12px_rgba(221,183,255,0.35)] group-hover:scale-105 transition-transform">
+<div class="w-full h-full rounded-full p-[2px] bg-surface">
+<div class="w-full h-full rounded-full bg-surface-container-high overflow-hidden flex items-center justify-center relative">
+<img class="w-full h-full object-cover" data-alt="Cinematography camera anamorphic lens close-up with purple glass coating reflections on sleek matte black desk" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCGa7_M7iVbLNAkMkZQKH4MtEVuLWpKcOTUCE58OFmW1Fqe4rF76PX-q4lywV_69kS6EfOEuVYVumnA3IKa13nmUflvnknWWQUQzu2ZrobxGDCLnVmLmoeI1kNiN08F6Ok8-xGBKHZenFreTkRjtmDZmLHjw_GLS3vbP4V_o4fgtZj3lwSn6gQigfmwh4ENFjNjH_9ZX1RW-pY89j1y--hJ3MWj8Qu8vb0tn778PQ"/>
+</div>
+</div>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant group-hover:text-primary transition-colors">Gear</span>
+</button>
+<!-- Highlight 5: Presets -->
+<button class="flex flex-col items-center gap-space-2xs shrink-0 group focus:outline-none pr-margin">
+<div class="w-16 h-16 rounded-full p-[2px] bg-gradient-to-tr from-primary via-secondary to-tertiary shadow-[0_0_12px_rgba(221,183,255,0.35)] group-hover:scale-105 transition-transform">
+<div class="w-full h-full rounded-full p-[2px] bg-surface">
+<div class="w-full h-full rounded-full bg-surface-container-high overflow-hidden flex items-center justify-center relative">
+<img class="w-full h-full object-cover" data-alt="Color grading palette swatch in dark neon hues, obsidian backdrop with ultraviolet luminescence" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA_LiiBNoylWWpspAN6NAARj8fP_94_belKaChk_dJPxCniRG00LtvKE-B1Mczri3VLnBRAw2lcg2t7BMZOa1_zyD6s-mCo1YAhiAo3wIYpJz0IsnQ2MN27Vqo9pRE8uhzOghKJv14d3YpA8DI5DKj9iYFo6DbRxaPzDTS0hXTYP_sb_BZ_96I7TOkZkPUaLHfogTl9bAqWE6wMtcZWkfVtqSL3yj96diuw6Cj3dw"/>
+</div>
+</div>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant group-hover:text-primary transition-colors">Presets</span>
+</button>
+</div>
+<!-- Profile Content Navigation Tabs -->
+<div class="sticky top-16 z-20 bg-surface/90 backdrop-blur-xl mt-space-sm">
+<div class="grid grid-cols-4 w-full px-space-xs py-space-2xs text-center">
+<!-- Tab 1: Grid (Active) -->
+<button class="relative flex flex-col items-center justify-center py-space-xs text-primary transition-colors group">
+<span class="material-symbols-outlined text-2xl" style="font-variation-settings: 'FILL' 1;">grid_on</span>
+<!-- Neon Underline Pill Indicator -->
+<span class="absolute bottom-0 w-8 h-1 rounded-full bg-gradient-to-r from-primary to-secondary shadow-[0_0_8px_#ddb7ff]"></span>
+</button>
+<!-- Tab 2: Reels -->
+<button class="relative flex flex-col items-center justify-center py-space-xs text-on-surface-variant hover:text-on-surface transition-colors">
+<span class="material-symbols-outlined text-2xl">movie</span>
+</button>
+<!-- Tab 3: Saved Rings -->
+<button class="relative flex flex-col items-center justify-center py-space-xs text-on-surface-variant hover:text-on-surface transition-colors">
+<span class="material-symbols-outlined text-2xl">bookmark</span>
+</button>
+<!-- Tab 4: Tagged -->
+<button class="relative flex flex-col items-center justify-center py-space-xs text-on-surface-variant hover:text-on-surface transition-colors">
+<span class="material-symbols-outlined text-2xl">person_pin</span>
+</button>
+</div>
+</div>
+<!-- Creator Media Grid (3-Column Minimal Obsidian Mosaic) -->
+<div class="grid grid-cols-3 gap-1 px-1 pt-1 pb-space-lg">
+<!-- Item 1 (Pinned Reel) -->
+<div class="relative aspect-square bg-surface-container-high overflow-hidden group cursor-pointer">
+<img class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105" data-alt="Atmospheric neon magenta and obsidian purple art installation with laser beams slicing through mist, cinematic ultra-wide angle view" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCKmF626pkJ_0FzzI6gSQla6MsOgYzE8Jh9WhsTN12rFCVI3zsh2JRbUCZ1xaLgbpXLHz1EdYXogcEHR30h1eSTlQ3O5mGpE7CmqB36uvycBkgkFxj5WsRM-tsTZQHkW9trwGWisbCqUFIu6yihYaB7J62Nntmsnop47x74TmEycs1wiGO09vcBzQhSKF5uSEylXNFzBI8HJfSFsZyl8A1EHO6sPlNBUDARnrXv4g"/>
+<!-- Pin Indicator Overlay -->
+<div class="absolute top-1.5 right-1.5 w-6 h-6 rounded-full bg-surface-container-lowest/80 backdrop-blur-md flex items-center justify-center shadow-md">
+<span class="material-symbols-outlined text-xs text-primary rotate-45" style="font-variation-settings: 'FILL' 1;">push_pin</span>
+</div>
+<div class="absolute bottom-1.5 left-1.5 flex items-center gap-0.5 text-on-surface text-[10px] font-label-sm drop-shadow-md">
+<span class="material-symbols-outlined text-[13px] text-primary" style="font-variation-settings: 'FILL' 1;">play_arrow</span>
+<span>184K</span>
+</div>
+</div>
+<!-- Item 2 (Carousel Media) -->
+<div class="relative aspect-square bg-surface-container-high overflow-hidden group cursor-pointer">
+<img class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105" data-alt="Futuristic neon holographic geometry floating in dark violet void, reflective metallic spheres, luxury digital render" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBDDqMHWSXKkmf42LIyLzkKPzSceLPAxoJ63XswtjRLrGNuXlwdvExOS78oKQqg8OT4UQMyNFAaP2Oa5IQoHwgW0p9VaoiHzHvZAihyNQsVX4Tg-r0uzVat4Ur99HdnrXEpxLVfvX3E5AbCQszcWIkFYPcfKV5kiIrUdeHhywSqTK7ehwVZvffOoW_Jl0Vl7Ma1z8EsoA_hLC8Y2eOpD79BflM025bcONDhYu4ZRg"/>
+<div class="absolute top-1.5 right-1.5 w-6 h-6 rounded-full bg-surface-container-lowest/80 backdrop-blur-md flex items-center justify-center shadow-md">
+<span class="material-symbols-outlined text-xs text-on-surface">layers</span>
+</div>
+<div class="absolute bottom-1.5 left-1.5 flex items-center gap-0.5 text-on-surface text-[10px] font-label-sm drop-shadow-md">
+<span class="material-symbols-outlined text-[12px] text-secondary" style="font-variation-settings: 'FILL' 1;">favorite</span>
+<span>24.2K</span>
+</div>
+</div>
+<!-- Item 3 (Photo) -->
+<div class="relative aspect-square bg-surface-container-high overflow-hidden group cursor-pointer">
+<img class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105" data-alt="Moody cinematic portrait of subject half-illuminated in electric cyan and glowing violet backlight against deep carbon backdrop" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBYapWiMIGMyE1TkCH0G5hCxfHbomgAwkejjI5pyE1jyyWqnURTpiVK1htR-MVsM0TnS2JrD_J5UETOEMRpaq9W8BjncdKzGSFN-ZJHS6dwafnWzA0eZN8c8hTkV9qA7k1FEBnDFDgIAiRb_jKoejzOUfppWdlA0HjjRNGWqa2vUe-bBM5pVeYa8LuZ__shEonLScGpc-43LtkKeRAAorXWBqOkCeT2g_q0-y4omQ"/>
+<div class="absolute bottom-1.5 left-1.5 flex items-center gap-0.5 text-on-surface text-[10px] font-label-sm drop-shadow-md">
+<span class="material-symbols-outlined text-[12px] text-secondary" style="font-variation-settings: 'FILL' 1;">favorite</span>
+<span>19.7K</span>
+</div>
+</div>
+<!-- Item 4 (Reel) -->
+<div class="relative aspect-square bg-surface-container-high overflow-hidden group cursor-pointer">
+<img class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105" data-alt="Speeding car light trails at night in Shinjuku Tokyo, glowing ultraviolet hues, long exposure motion blur" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB3hJIdca9rIiJfoqdUlmmRT3YHJhe6mmfv9sjVPsteiIiQcJaLFVZdt1xYo8xhyAmQO52zhoCQM1c_-_D90TFps0yc1K0pF1qNxk9l0QsSbf1LEga_1CI9LzSStuAk-S8wWNUTPrxkUSl1kgPHJ624fIGL2xqNP0Eus8xoATUYbvFy9ChgORJN5hvv2MphwX1BmMKfTQAgFLp_s57vhKwUTDMTyGHBvlLp-UMiGQ"/>
+<div class="absolute bottom-1.5 left-1.5 flex items-center gap-0.5 text-on-surface text-[10px] font-label-sm drop-shadow-md">
+<span class="material-symbols-outlined text-[13px] text-primary" style="font-variation-settings: 'FILL' 1;">play_arrow</span>
+<span>92.4K</span>
+</div>
+</div>
+<!-- Item 5 (Reel) -->
+<div class="relative aspect-square bg-surface-container-high overflow-hidden group cursor-pointer">
+<img class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105" data-alt="Surreal purple crystal monolith floating over calm black water mirror under starlit obsidian sky, aesthetic fantasy art" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBqK93yf1vJ3syJvntFRBKRhQjmuBGvJAnnXVGng3uiH83eQwfMEmZ3ykyPh0oAeBkT9qyDOQc81i30fsPLv3i6f3-7Fo_vgWlNgTMC6u0JW4Hpb6DI8iwQnT-VoUlnnpuMTCoDLCqKc-2iP452SV3snZl7GiUs43e86Os4arom36RKSM68pwySD5ObCGBSd_a43nFQZnCepTaxaWMyy6COeKctUQL-V7PylLK9_w"/>
+<div class="absolute bottom-1.5 left-1.5 flex items-center gap-0.5 text-on-surface text-[10px] font-label-sm drop-shadow-md">
+<span class="material-symbols-outlined text-[13px] text-primary" style="font-variation-settings: 'FILL' 1;">play_arrow</span>
+<span>61.1K</span>
+</div>
+</div>
+<!-- Item 6 (Photo) -->
+<div class="relative aspect-square bg-surface-container-high overflow-hidden group cursor-pointer">
+<img class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105" data-alt="Minimalist high fashion silhouette holding a glowing circular violet ring light in complete darkness, editorial composition" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDq_sacrnGFdiLM35vUZSGYSRNAIGcx_H1YEwejDth9uPrgO8zR9m2TK0tmljY8nLRn0ki70jPSbrqn9DF87xZ5MWq8-E-BCkpBnSorO8X6bZ64HY3hP7M3_agxqG9Hwal2N61OGCOkbiFhxt0cDvpF3ClWjzVhSlZGZ3YBgri_7-tlzSHYQvRMwWUkYneqKniZc5EHDoBEO1HOtcdiapYQwEBULjK0EJayLWLtGQ"/>
+<div class="absolute bottom-1.5 left-1.5 flex items-center gap-0.5 text-on-surface text-[10px] font-label-sm drop-shadow-md">
+<span class="material-symbols-outlined text-[12px] text-secondary" style="font-variation-settings: 'FILL' 1;">favorite</span>
+<span>32.8K</span>
+</div>
+</div>
+<!-- Item 7 (Carousel Media) -->
+<div class="relative aspect-square bg-surface-container-high overflow-hidden group cursor-pointer">
+<img class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105" data-alt="Cybernetic mechanical flower blooming with luminous violet circuit petals, hyperdetailed cinematic rendering" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCKfenmcGuLz0FPxYiu1HBKJLhaEjgrFMaNfHV0bGS28eDK7jzxhLios0lbxP6lGwThN1C-iub5tWP6ezuzP_BrKjc7yYgT9_Kw3AMk0eypTe6_Pbk7t3GqDXvLHPCPkISYceVWi3ISS7ypLBPlXJh9g8lsmytECuOSqT9oBcU6G6NCcoPi0KPuMs4jDj7JUwaNoYe4j9yDOddlM69V0Luaf1FiyW2fp5WZAo_63Q"/>
+<div class="absolute top-1.5 right-1.5 w-6 h-6 rounded-full bg-surface-container-lowest/80 backdrop-blur-md flex items-center justify-center shadow-md">
+<span class="material-symbols-outlined text-xs text-on-surface">layers</span>
+</div>
+<div class="absolute bottom-1.5 left-1.5 flex items-center gap-0.5 text-on-surface text-[10px] font-label-sm drop-shadow-md">
+<span class="material-symbols-outlined text-[12px] text-secondary" style="font-variation-settings: 'FILL' 1;">favorite</span>
+<span>45.0K</span>
+</div>
+</div>
+<!-- Item 8 (Reel) -->
+<div class="relative aspect-square bg-surface-container-high overflow-hidden group cursor-pointer">
+<img class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105" data-alt="DJ console glowing with neon purple sound wave meters at luxury underground techno venue in Berlin, high energy" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCXTWjpCCwiCDhc9RlXvgyG8NtKvS6N0EN36emZEJKfG2Qqn2XuYmHJsK5OlXtBX3LpcvhuMq68KFD8Yi8l4HjcLNOzQ2BWnm8DvG1k_f6gocpQuuDGlP07LLVtdf2_QIQUoOz2iOLg8DTvtQ1pJcA0Ob8tcy7dXRxAjVJsTmeRBEV3JO-MbFd8PCc7gidBGAK_l-Ujxyf48OEUZ0o9UUPAHst-cLyU4kFQzoxXnA"/>
+<div class="absolute bottom-1.5 left-1.5 flex items-center gap-0.5 text-on-surface text-[10px] font-label-sm drop-shadow-md">
+<span class="material-symbols-outlined text-[13px] text-primary" style="font-variation-settings: 'FILL' 1;">play_arrow</span>
+<span>112K</span>
+</div>
+</div>
+<!-- Item 9 (Photo) -->
+<div class="relative aspect-square bg-surface-container-high overflow-hidden group cursor-pointer">
+<img class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105" data-alt="Architecture dusk photograph of sharp angular brutalist glass building lit by ultraviolet architectural fixtures" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA4i1en1ujVJARf_BM8go_t9Y-ZCK_65eLc1pcCgCHhcVKRk9q-SXgvdcVBcouho2gNK8Iq4FHpxsW-GahyYTDUNGBCxRc8bcs5zSkW_E0OCWaxK_g8kWQebwTzEg_VSjAeLsFPf3sSRXovfAJkkAnKxYLAVACc62ZLkfOs68cUU_yB2P7yFugdWnpdzDgmgZBLOXRMiyYh-ec76jNepCgmg3QcYifrXYm1epynYg"/>
+<div class="absolute bottom-1.5 left-1.5 flex items-center gap-0.5 text-on-surface text-[10px] font-label-sm drop-shadow-md">
+<span class="material-symbols-outlined text-[12px] text-secondary" style="font-variation-settings: 'FILL' 1;">favorite</span>
+<span>15.3K</span>
+</div>
+</div>
+</div>
+<!-- End of Feed Ring Micro-Delight Stamp -->
+<div class="flex flex-col items-center justify-center py-space-lg text-center opacity-70">
+<div class="w-8 h-8 rounded-full border border-primary/40 flex items-center justify-center mb-space-2xs shadow-[0_0_12px_rgba(221,183,255,0.2)]">
+<span class="material-symbols-outlined text-primary text-sm">all_inclusive</span>
+</div>
+<span class="font-label-sm text-label-sm text-outline">You're caught up with Maya's Rings</span>
+</div>
+</div></main><nav class="fixed bottom-0 w-full z-50 pb-safe pointer-events-none" data-active-classes="text-primary after:content-[''] after:w-1 after:h-1 after:bg-primary after:rounded-full after:shadow-[0_0_8px_#ddb7ff] after:absolute after:bottom-1"><div class="px-margin pb-space-sm pt-space-2xs max-w-md mx-auto"><div class="pointer-events-auto h-16 rounded-full bg-surface-container-lowest/85 backdrop-blur-2xl px-space-sm flex items-center justify-between shadow-[0_12px_32px_-4px_rgba(183,109,255,0.25),0_0_0_1px_rgba(221,183,255,0.15)]"><a class="relative flex flex-col items-center justify-center w-12 h-12 text-on-surface-variant hover:text-on-surface transition-all gap-0.5" data-path="home-feed" href="#"><span class="material-symbols-outlined text-2xl">home</span><span class="font-label-sm text-[10px] leading-tight">Home</span></a><a class="relative flex flex-col items-center justify-center w-12 h-12 text-on-surface-variant hover:text-on-surface transition-all gap-0.5" data-path="explore-search" href="#"><span class="material-symbols-outlined text-2xl">search</span><span class="font-label-sm text-[10px] leading-tight">Explore</span></a><div class="relative -top-3.5 flex items-center justify-center"><a class="w-13 h-13 rounded-full bg-gradient-to-tr from-inverse-primary via-primary-container to-secondary p-0.5 shadow-[0_0_24px_rgba(183,109,255,0.65)] hover:scale-105 active:scale-95 transition-transform flex items-center justify-center" data-path="create-post" href="#"><div class="w-full h-full rounded-full bg-surface-container-lowest/80 flex items-center justify-center"><span class="material-symbols-outlined text-primary text-3xl font-bold">add</span></div></a></div><a class="relative flex flex-col items-center justify-center w-12 h-12 text-on-surface-variant hover:text-on-surface transition-all gap-0.5" data-path="reels-feed" href="#"><span class="material-symbols-outlined text-2xl">movie</span><span class="font-label-sm text-[10px] leading-tight">Reels</span></a><a aria-current="page" class="relative flex flex-col items-center justify-center w-12 h-12 transition-all gap-0.5 text-primary after:content-[''] after:w-1 after:h-1 after:bg-primary after:rounded-full after:shadow-[0_0_8px_#ddb7ff] after:absolute after:bottom-1" data-path="profile-hub" href="#"><div class="p-[1.5px] rounded-full bg-gradient-to-tr from-tertiary via-primary to-secondary shadow-[0_0_8px_rgba(221,183,255,0.4)]"><img alt="Profile avatar" class="w-5 h-5 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuADCSOFbw_wHxgnamhs6Z5tF3AUrW_ydjStPM_OiPf077smJZ5br-C1Q-9DXzTk4SvnEZCLk_HNxmmq66xoz2vjGbA13r3ZnfOaM9KbybhX3qTBHKJ_V0UwPxlTtN2BQKgezxWX6iKQhHTb0yeSn0cxw82pen6QUjoW2lyAOZpbL9PdjyKozM_IjHRzN25svxmKFjvPFiXDeImmqJ_866LEcWI-SHSNRwyS-UJ6Iw"/></div><span class="font-label-sm text-[10px] leading-tight">Profile</span></a></div><div class="w-full flex justify-center pt-space-xs"><div class="w-9 h-1 rounded-full bg-on-surface/20"></div></div></div></nav></body></html>
+
+<!-- Login & Authentication -->
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_blank" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700&amp;family=Outfit:wght@600;700&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { colors: { "primary-container": "#b76dff", "surface-variant": "#36343a", "on-error": "#690005", "on-tertiary-fixed": "#001f26", "on-secondary-container": "#ffd8fd", "on-tertiary": "#003640", "on-secondary": "#580065", "surface": "#141318", "on-secondary-fixed": "#36003e", "tertiary-fixed-dim": "#4cd7f6", "outline-variant": "#4d4354", "surface-tint": "#ddb7ff", "inverse-on-surface": "#312f35", "tertiary-fixed": "#acedff", "on-primary-fixed": "#2c0051", "on-tertiary-container": "#002f38", "inverse-primary": "#842bd2", "secondary": "#fbabff", "secondary-container": "#ae05c6", "error": "#ffb4ab", "on-error-container": "#ffdad6", "on-primary": "#490080", "secondary-fixed": "#ffd6fd", "background": "#141318", "surface-container-low": "#1c1b20", "on-surface-variant": "#cfc2d6", "on-tertiary-fixed-variant": "#004e5c", "primary-fixed-dim": "#ddb7ff", "inverse-surface": "#e6e1e8", "on-secondary-fixed-variant": "#7c008e", "primary": "#ddb7ff", "on-primary-container": "#400071", "surface-container-highest": "#36343a", "tertiary": "#4cd7f6", "on-surface": "#e6e1e8", "outline": "#988d9f", "primary-fixed": "#f0dbff", "on-primary-fixed-variant": "#6900b3", "tertiary-container": "#009eb9", "surface-container-lowest": "#0f0d13", "secondary-fixed-dim": "#fbabff", "surface-container": "#201f24", "surface-container-high": "#2b292f", "surface-bright": "#3a383e", "surface-dim": "#141318", "on-background": "#e6e1e8", "error-container": "#93000a" }, borderRadius: { "DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px" }, spacing: { "space-xl": "2rem", "space-xs": "0.5rem", "space-md": "1rem", "space-2xl": "3rem", "space-lg": "1.5rem", "gutter-desktop": "1.5rem", "margin": "1rem", "space-sm": "0.75rem", "space-2xs": "0.25rem", "margin-desktop": "2.5rem", "gutter": "1rem" }, fontFamily: { "label-lg": ["Inter"], "headline-lg-mobile": ["Outfit"], "headline-sm": ["Outfit"], "headline-lg": ["Outfit"], "body-md": ["Plus Jakarta Sans"], "label-sm": ["Inter"], "body-sm": ["Plus Jakarta Sans"], "display-lg-mobile": ["Outfit"], "body-lg": ["Plus Jakarta Sans"], "label-md": ["Inter"], "display-lg": ["Outfit"] }, fontSize: { "label-lg": ["0.875rem", { lineHeight: "1.25rem", letterSpacing: "0.02em", fontWeight: "600" }], "headline-lg-mobile": ["1.5rem", { lineHeight: "2rem", letterSpacing: "-0.015em", fontWeight: "600" }], "headline-sm": ["1.25rem", { lineHeight: "1.75rem", letterSpacing: "-0.01em", fontWeight: "600" }], "headline-lg": ["2rem", { lineHeight: "2.5rem", letterSpacing: "-0.02em", fontWeight: "600" }], "body-md": ["0.9375rem", { lineHeight: "1.5rem", letterSpacing: "0.005em", fontWeight: "400" }], "label-sm": ["0.6875rem", { lineHeight: "0.875rem", letterSpacing: "0.04em", fontWeight: "500" }], "body-sm": ["0.8125rem", { lineHeight: "1.25rem", letterSpacing: "0.01em", fontWeight: "400" }], "display-lg-mobile": ["2.25rem", { lineHeight: "2.75rem", letterSpacing: "-0.02em", fontWeight: "700" }], "body-lg": ["1.125rem", { lineHeight: "1.75rem", letterSpacing: "0em", fontWeight: "400" }], "label-md": ["0.75rem", { lineHeight: "1rem", letterSpacing: "0.03em", fontWeight: "600" }], "display-lg": ["3.5rem", { lineHeight: "4rem", letterSpacing: "-0.03em", fontWeight: "700" }] } } } };</script><style>@layer base { html, body { margin: 0; padding: 0; } .pb-safe { padding-bottom: env(safe-area-inset-bottom, 0px); } .pt-safe { padding-top: env(safe-area-inset-top, 0px); } main > :first-child { margin-top: 0 !important; } main > :last-child { margin-bottom: 0 !important; } } ::-webkit-scrollbar { display: none; }</style><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head><body class="bg-surface font-body-md text-on-surface min-h-screen flex flex-col antialiased selection:bg-primary/30 selection:text-primary relative overflow-x-hidden"><div class="pointer-events-none fixed inset-0 overflow-hidden z-0"><div class="absolute -top-32 -left-20 w-80 h-80 rounded-full bg-primary-container/20 blur-[110px]"></div><div class="absolute top-1/3 -right-24 w-88 h-88 rounded-full bg-secondary-container/20 blur-[130px]"></div><div class="absolute -bottom-24 left-1/4 w-72 h-72 rounded-full bg-inverse-primary/25 blur-[120px]"></div></div><header class="fixed top-0 w-full z-50 bg-transparent backdrop-blur-md"><div class="pt-safe"><div class="h-6 px-margin flex items-center justify-between text-on-surface-variant font-label-sm text-label-sm"><span class="font-semibold text-on-surface tracking-tight">9:41</span><div class="flex items-center gap-space-2xs"><span class="material-symbols-outlined text-sm">signal_cellular_alt</span><span class="material-symbols-outlined text-sm">wifi</span><span class="material-symbols-outlined text-sm rotate-90">battery_full</span></div></div></div><div class="h-16 px-margin flex items-center justify-between"><button aria-label="Go back" class="w-11 h-11 -ml-space-2xs flex items-center justify-center rounded-full text-on-surface hover:text-primary transition-colors bg-surface-container-low/60 hover:bg-surface-container-high/80 border border-outline-variant/30 backdrop-blur-xl shadow-[0_4px_16px_rgba(0,0,0,0.3)] active:scale-95" onclick="history.back()"><span class="material-symbols-outlined text-2xl">arrow_back</span></button><div class="flex items-center gap-space-2xs"><button aria-label="Help &amp; Support" class="h-10 px-space-sm flex items-center justify-center gap-1 rounded-full text-on-surface-variant hover:text-primary bg-surface-container-low/60 hover:bg-surface-container-high/80 border border-outline-variant/30 backdrop-blur-xl font-label-sm text-label-sm transition-colors active:scale-95"><span class="material-symbols-outlined text-lg text-primary">help_outline</span><span>Help</span></button></div></div></header><main class="flex-1 flex flex-col relative w-full pt-16 pb-safe z-10"><div class="flex flex-col w-full px-margin pb-space-xl">
+<!-- Glowing Rings & Brand Emblem -->
+<div class="flex flex-col items-center justify-center pt-space-sm pb-space-lg relative">
+<div class="relative w-28 h-28 flex items-center justify-center">
+<!-- Outer Pulsing Ambient Halo -->
+<div class="absolute inset-0 rounded-full bg-gradient-to-tr from-primary-container/30 via-secondary-container/20 to-tertiary-container/20 blur-2xl animate-pulse"></div>
+<!-- Interactive SVG Concentric Rings Emblem -->
+<svg class="w-full h-full relative z-10 drop-shadow-[0_0_20px_rgba(183,109,255,0.45)]" fill="none" viewbox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+<circle cx="50" cy="50" r="44" stroke="#ddb7ff" stroke-dasharray="4 6" stroke-opacity="0.2" stroke-width="1.5"></circle>
+<circle cx="50" cy="50" r="36" stroke="url(#ringGrad1)" stroke-width="2.5"></circle>
+<circle cx="50" cy="50" r="26" stroke="#acedff" stroke-dasharray="2 4" stroke-opacity="0.35" stroke-width="1.5"></circle>
+<circle cx="50" cy="50" r="17" stroke="url(#ringGrad2)" stroke-width="3"></circle>
+<circle class="animate-ping" cx="50" cy="50" fill="#ddb7ff" r="6" style="transform-origin: center; animation-duration: 3s;"></circle>
+<circle cx="50" cy="50" fill="#f0dbff" r="5"></circle>
+<defs>
+<lineargradient gradientunits="userSpaceOnUse" id="ringGrad1" x1="14" x2="86" y1="14" y2="86">
+<stop stop-color="#4cd7f6"></stop>
+<stop offset="0.5" stop-color="#ddb7ff"></stop>
+<stop offset="1" stop-color="#fbabff"></stop>
+</lineargradient>
+<lineargradient gradientunits="userSpaceOnUse" id="ringGrad2" x1="33" x2="67" y1="33" y2="67">
+<stop stop-color="#fbabff"></stop>
+<stop offset="1" stop-color="#b76dff"></stop>
+</lineargradient>
+</defs>
+</svg>
+<!-- Live Broadcast / Frequency Tag -->
+<div class="absolute -bottom-2 px-space-xs py-0.5 rounded-full bg-surface-container-high/90 backdrop-blur-md shadow-md flex items-center gap-1.5 z-20">
+<span class="w-1.5 h-1.5 rounded-full bg-tertiary animate-pulse"></span>
+<span class="font-label-sm text-label-sm text-tertiary-fixed tracking-wider uppercase">NODE 09</span>
+</div>
+</div>
+<!-- Title & Futuristic Header -->
+<div class="mt-space-md text-center">
+<h1 class="font-display-lg-mobile text-display-lg-mobile tracking-tight text-on-surface bg-clip-text text-transparent bg-gradient-to-b from-primary-fixed via-on-surface to-on-surface-variant">RINGRAM</h1>
+<p class="font-body-md text-body-md text-on-surface-variant mt-space-2xs">Enter the Orbit • Synced Frequency</p>
+</div>
+</div>
+<!-- Credentials Form Card -->
+<div class="w-full bg-surface-container-low/75 backdrop-blur-2xl rounded-lg p-space-lg shadow-xl shadow-surface-container-lowest/80 relative overflow-hidden flex flex-col gap-space-md">
+<!-- Subtle Top Edge Ambient Highlight -->
+<div class="absolute -top-12 left-1/2 -translate-x-1/2 w-48 h-20 bg-primary/20 blur-xl pointer-events-none"></div>
+<form class="flex flex-col gap-space-md relative z-10" id="loginForm" onsubmit="event.preventDefault(); triggerOrbitAuth();">
+<!-- Input: Identity / Handle / Email -->
+<div class="flex flex-col gap-space-2xs">
+<label class="font-label-sm text-label-sm text-on-surface-variant px-space-xs" for="ringramHandle">RINGRAM ID / FREQUENCY</label>
+<div class="relative flex items-center group">
+<div class="absolute left-space-md text-primary flex items-center pointer-events-none transition-transform group-focus-within:scale-110">
+<span class="material-symbols-outlined text-xl" style="font-variation-settings: 'FILL' 1;">alternate_email</span>
+</div>
+<input autocomplete="username" class="w-full h-14 pl-12 pr-space-md rounded-full bg-surface-container text-on-surface font-body-md text-body-md placeholder:text-outline/70 focus:outline-none focus:bg-surface-container-high transition-all shadow-inner" id="ringramHandle" placeholder="handle or signal@ringram.io" required="" type="text"/>
+</div>
+</div>
+<!-- Input: Passkey / Master Secret -->
+<div class="flex flex-col gap-space-2xs">
+<div class="flex items-center justify-between px-space-xs">
+<label class="font-label-sm text-label-sm text-on-surface-variant" for="ringramKey">PASSCODE MATRIX</label>
+<a class="font-label-sm text-label-sm text-primary hover:text-primary-fixed transition-colors" href="#">Reset Key?</a>
+</div>
+<div class="relative flex items-center group">
+<div class="absolute left-space-md text-primary flex items-center pointer-events-none transition-transform group-focus-within:scale-110">
+<span class="material-symbols-outlined text-xl" style="font-variation-settings: 'FILL' 1;">lock_open</span>
+</div>
+<input autocomplete="current-password" class="w-full h-14 pl-12 pr-14 rounded-full bg-surface-container text-on-surface font-body-md text-body-md placeholder:text-outline/70 focus:outline-none focus:bg-surface-container-high transition-all shadow-inner tracking-widest" id="ringramKey" placeholder="••••••••••••" required="" type="password"/>
+<button aria-label="Toggle password visibility" class="absolute right-space-sm w-10 h-10 flex items-center justify-center rounded-full text-on-surface-variant hover:text-primary active:scale-95 transition-all" onclick="toggleKeyVisibility()" type="button">
+<span class="material-symbols-outlined text-xl" id="visIcon">visibility</span>
+</button>
+</div>
+</div>
+<!-- Action Row: Stay Connected & Quantum Save -->
+<div class="flex items-center justify-between px-space-xs pt-space-2xs">
+<label class="flex items-center gap-space-xs cursor-pointer select-none">
+<input checked="" class="hidden peer" id="persistentOrb" type="checkbox"/>
+<div class="w-5 h-5 rounded-full bg-surface-container-high peer-checked:bg-primary-container flex items-center justify-center transition-all shadow-inner">
+<span class="material-symbols-outlined text-sm text-on-primary-container font-bold scale-0 peer-checked:scale-100 transition-transform">check</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Keep Orbit Active</span>
+</label>
+<span class="font-label-sm text-label-sm text-tertiary-fixed-dim flex items-center gap-1">
+<span class="material-symbols-outlined text-xs">encrypted</span> TLS 1.3
+        </span>
+</div>
+<!-- Primary Gradient Launch Button -->
+<button class="w-full h-14 mt-space-2xs rounded-full bg-gradient-to-r from-primary-container via-inverse-primary to-secondary-container text-on-primary font-label-lg text-label-lg tracking-wider uppercase flex items-center justify-center gap-space-xs shadow-lg shadow-primary-container/30 active:scale-[0.98] transition-all relative overflow-hidden" id="submitBtn" type="submit">
+<span class="relative z-10 flex items-center gap-2">
+<span>Enter Orbit</span>
+<span class="material-symbols-outlined text-lg">arrow_forward</span>
+</span>
+<div class="absolute inset-0 bg-white/10 opacity-0 hover:opacity-100 transition-opacity"></div>
+</button>
+</form>
+<!-- Visual Biometric Express Row -->
+<div class="flex flex-col gap-space-sm pt-space-xs">
+<div class="flex items-center gap-space-sm my-space-2xs">
+<div class="flex-1 h-px bg-surface-bright"></div>
+<span class="font-label-sm text-label-sm text-outline uppercase tracking-widest">or tap sensor</span>
+<div class="flex-1 h-px bg-surface-bright"></div>
+</div>
+<!-- Biometric Large Interactive Surface -->
+<button class="w-full py-space-sm px-space-md rounded-full bg-surface-container flex items-center justify-between text-on-surface hover:bg-surface-bright active:scale-95 transition-all shadow-md group" onclick="triggerBiometricHaptic()" type="button">
+<div class="flex items-center gap-space-sm">
+<div class="w-10 h-10 rounded-full bg-surface-container-high flex items-center justify-center text-primary group-hover:text-primary-fixed shadow-inner">
+<span class="material-symbols-outlined text-2xl group-hover:scale-110 transition-transform" style="font-variation-settings: 'FILL' 1;">fingerprint</span>
+</div>
+<div class="flex flex-col text-left">
+<span class="font-label-lg text-label-lg text-on-surface">Touch Android Sensor</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Biometrics • Fast Pass</span>
+</div>
+</div>
+<div class="flex items-center gap-1 text-primary pr-space-xs">
+<span class="w-2 h-2 rounded-full bg-primary-container animate-ping"></span>
+<span class="material-symbols-outlined text-xl">sensors</span>
+</div>
+</button>
+<!-- Fast Access Alternate Federated Auth Buttons -->
+<div class="grid grid-cols-2 gap-space-sm pt-space-2xs">
+<button aria-label="Continue with Google" class="h-12 rounded-full bg-surface-container-high hover:bg-surface-bright flex items-center justify-center gap-space-xs text-on-surface font-label-md text-label-md active:scale-95 transition-all shadow-sm" type="button">
+<svg class="w-4 h-4" fill="currentColor" viewbox="0 0 24 24">
+<path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"></path>
+<path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"></path>
+<path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.06H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.94l2.85-2.22.81-.63z" fill="#FBBC05"></path>
+<path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.06l3.66 2.84c.87-2.6 3.3-4.52 6.16-4.52z" fill="#EA4335"></path>
+</svg>
+<span>Google</span>
+</button>
+<button aria-label="Continue with Apple ID" class="h-12 rounded-full bg-surface-container-high hover:bg-surface-bright flex items-center justify-center gap-space-xs text-on-surface font-label-md text-label-md active:scale-95 transition-all shadow-sm" type="button">
+<svg class="w-4 h-4 fill-current" viewbox="0 0 170 170">
+<path d="M150.37 130.25c-2.45 5.66-5.35 10.87-8.71 15.66-4.58 6.53-8.33 11.05-11.22 13.56-4.48 4.12-9.28 6.23-14.42 6.35-3.69 0-8.14-1.05-13.32-3.18-5.19-2.12-9.97-3.17-14.34-3.17-4.58 0-9.49 1.05-14.75 3.17-5.26 2.13-9.5 3.24-12.74 3.35-4.35.13-9.16-1.9-14.42-6.08-3.69-3.04-7.69-7.85-12-14.42-6.53-9.97-11.64-21.2-15.34-33.68-3.7-12.48-5.55-24.36-5.55-35.63 0-14.12 3.65-26.04 10.95-35.75 7.3-9.71 16.5-14.65 27.6-14.82 4.9 0 10.37 1.34 16.42 4.02 6.05 2.68 9.96 4.07 11.73 4.18 1.44 0 5.63-1.5 12.57-4.5 6.94-3 12.87-4.29 17.79-3.87 13.59.88 24.35 6.25 32.27 16.12-11.85 7.18-17.65 17.03-17.41 29.54.23 9.8 4.02 18.06 11.37 24.77 7.35 6.72 16.18 10.42 26.5 11.11-2.28 6.96-4.89 13.88-7.84 20.76zM119.22 33.15c0-7.39 2.65-14.28 7.95-20.67 5.3-6.39 11.87-10.47 19.71-12.24.47 2.12.71 4.12.71 6 0 7.3-2.73 14.36-8.2 21.18-5.46 6.82-12.18 10.87-20.17 12.15-.36-2.12-.54-4.26-.54-6.42z"></path>
+</svg>
+<span>Apple ID</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Sign-Up Prompt & Frequency Registry -->
+<div class="mt-space-lg flex flex-col items-center justify-center gap-space-xs text-center">
+<div class="flex items-center gap-1.5">
+<span class="font-body-md text-body-md text-on-surface-variant">Unregistered signal?</span>
+<a class="font-label-lg text-label-lg text-primary hover:text-primary-fixed underline underline-offset-4 decoration-primary/40 transition-colors" href="#register">
+        Create RINGRAM ID
+      </a>
+</div>
+<!-- Active Android Device / Safety Micro Badge -->
+<div class="flex items-center gap-space-xs mt-space-xs px-space-md py-1.5 rounded-full bg-surface-container-low text-on-surface-variant text-label-sm font-label-sm shadow-inner">
+<span class="material-symbols-outlined text-sm text-tertiary">security</span>
+<span>End-to-End Quantum Encryption</span>
+<span class="text-outline">•</span>
+<button class="text-primary hover:text-primary-fixed" type="button">EN • Global</button>
+</div>
+</div>
+<!-- Client Interaction Script for Tactile Feedback -->
+<script>
+    function toggleKeyVisibility() {
+      const input = document.getElementById('ringramKey');
+      const icon = document.getElementById('visIcon');
+      if (input.type === 'password') {
+        input.type = 'text';
+        icon.textContent = 'visibility_off';
+      } else {
+        input.type = 'password';
+        icon.textContent = 'visibility';
+      }
+    }
+
+    function triggerBiometricHaptic() {
+      if (navigator.vibrate) {
+        navigator.vibrate([30, 40, 30]);
+      }
+      const btn = event.currentTarget;
+      btn.classList.add('bg-primary-container/20');
+      setTimeout(() => {
+        btn.classList.remove('bg-primary-container/20');
+      }, 500);
+    }
+
+    function triggerOrbitAuth() {
+      const btn = document.getElementById('submitBtn');
+      const originalText = btn.innerHTML;
+      btn.innerHTML = `
+        <span class="flex items-center gap-2">
+          <svg class="animate-spin h-5 w-5 text-on-primary" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24">
+            <circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle>
+            <path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8v8H4z"></path>
+          </svg>
+          <span>Aligning Orbit...</span>
+        </span>
+      `;
+      btn.disabled = true;
+
+      setTimeout(() => {
+        btn.innerHTML = `
+          <span class="flex items-center gap-2 text-tertiary-fixed">
+            <span class="material-symbols-outlined">check_circle</span>
+            <span>Orbit Locked!</span>
+          </span>
+        `;
+        if (navigator.vibrate) {
+          navigator.vibrate(50);
+        }
+      }, 1200);
+    }
+  </script>
+</div></main><footer class="fixed bottom-0 w-full z-40 pb-safe pointer-events-none"><div class="w-full flex justify-center pb-space-xs"><div class="w-9 h-1 rounded-full bg-on-surface/25"></div></div></footer></body></html>

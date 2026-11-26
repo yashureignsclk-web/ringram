@@ -1,0 +1,119 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --color-surface: #141318;
+  --color-surface-dim: #141318;
+  --color-surface-container-lowest: #0f0d13;
+  --color-surface-container-low: #1c1b20;
+  --color-surface-container: #201f24;
+  --color-surface-container-high: #2b292f;
+  --color-surface-container-highest: #36343a;
+  --color-surface-bright: #3a383e;
+  --color-surface-variant: #36343a;
+
+  --color-primary: #ddb7ff;
+  --color-primary-container: #b76dff;
+  --color-primary-fixed: #f0dbff;
+  --color-primary-fixed-dim: #ddb7ff;
+  --color-inverse-primary: #842bd2;
+  --color-on-primary: #490080;
+  --color-on-primary-container: #400071;
+  --color-on-primary-fixed: #2c0051;
+
+  --color-secondary: #fbabff;
+  --color-secondary-container: #ae05c6;
+  --color-secondary-fixed: #ffd6fd;
+  --color-on-secondary: #580065;
+  --color-on-secondary-container: #ffd8fd;
+
+  --color-tertiary: #4cd7f6;
+  --color-tertiary-container: #009eb9;
+  --color-tertiary-fixed: #acedff;
+  --color-tertiary-fixed-dim: #4cd7f6;
+  --color-on-tertiary: #003640;
+  --color-on-tertiary-container: #002f38;
+  --color-on-tertiary-fixed: #001f26;
+
+  --color-on-surface: #e6e1e8;
+  --color-on-surface-variant: #cfc2d6;
+  --color-on-background: #e6e1e8;
+  --color-outline: #988d9f;
+  --color-outline-variant: #4d4354;
+  --color-error: #ffb4ab;
+  --color-error-container: #93000a;
+  --color-on-error: #690005;
+
+  --font-display: "Outfit", system-ui, sans-serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, sans-serif;
+}
+
+@layer base {
+  html,
+  body {
+    margin: 0;
+    padding: 0;
+    background-color: #141318;
+    color: #e6e1e8;
+    font-family: var(--font-sans);
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@keyframes marquee {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-marquee {
+  animation: marquee 12s linear infinite;
+}
+
+@keyframes heart-pop {
+  0% {
+    opacity: 0;
+    transform: scale(0.4);
+  }
+  25% {
+    opacity: 1;
+    transform: scale(1.2);
+  }
+  55% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  100% {
+    opacity: 0;
+    transform: scale(1.1);
+  }
+}
+
+.animate-heart-pop {
+  animation: heart-pop 680ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-marquee,
+  .animate-spin,
+  .animate-pulse,
+  .animate-ping,
+  .animate-heart-pop {
+    animation: none !important;
+  }
+}

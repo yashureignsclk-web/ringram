@@ -1,0 +1,6 @@
+{
+  "name": "RINGRAM",
+  "description": "Nocturnal visual social network for creators, stories, short-form reels, and studio capture.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
